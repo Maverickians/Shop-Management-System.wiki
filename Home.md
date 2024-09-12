@@ -4,7 +4,7 @@
   - [Mamunur Roshid](https://github.com/mamunurroshid14)
   - [Md. Shakhawat Hosen](https://github.com/Shakhawat16)
   - [Md. Mahfuz Molla](https://github.com/AptalKus)
-  - [Ali Jakey Shariar](https://github.com/username)
+  - [Ali Jakey Shariar](https://github.com/jakey397)
   - [Mahammad Rokibul Hasan Shanto](https://github.com/shanto832)
   - [Mahfuzur Rahman](https://github.com/AnonymousSerpant)
 - **Title of the Project**: [A Smart Shop Management System.](https://github.com/Maverickians/Shop-Management-System)
