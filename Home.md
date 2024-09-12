@@ -7,7 +7,7 @@
   - [Ali Jakey Shariar](https://github.com/username)
   - [Mahammad Rokibul Hasan Shanto](https://github.com/shanto832)
   - [Mahfuzur Rahman](https://github.com/AnonymousSerpant)
-- **Title of the Project**: [A Smart Shop Management System.](https://github.com/Maverickians/git-wiki-demo/wiki)
+- **Title of the Project**: [A Smart Shop Management System.](https://github.com/Maverickians/Shop-Management-System)
 ## 2. Overview of the Project
 ### Story Description
 The Smart Shop Management System is designed to streamline the operations of a retail store. Each product in the store is assigned a unique barcode, which is used for tracking inventory and sales. Salesmen use a barcode scanner to process sales, while data entry operators ensure that each product is correctly labeled with a barcode. Managers have access to comprehensive sales reports and inventory data, enabling them to make informed decisions.
