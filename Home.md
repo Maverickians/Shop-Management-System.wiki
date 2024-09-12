@@ -41,5 +41,5 @@ The Smart Shop Management System is designed to streamline the operations of a r
 - [Other actions]: [Description of the mechanics and flow]
 
 ## 6. Assets
-- **[Images](https://github.com/Maverickians/Shop-Management-System/blob/main/images)**
+- [**Images**](https://github.com/Maverickians/Shop-Management-System/blob/main/images)
 - [**Sounds**](https://github.com/Maverickians/Shop-Management-System/tree/main/Sounds)
