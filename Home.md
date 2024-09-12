@@ -25,7 +25,7 @@ The Smart Shop Management System is designed to streamline the operations of a r
 - **Background Music**: Light, unobtrusive background music in the manager’s dashboard to enhance the user experience.
 
 ## 3. Project Flow Screens and Flow
-![demo image](https://github.com/Maverickians/git-wiki-demo/blob/main/images/demo.png)
+![demo image](https://github.com/Maverickians/Shop-Management-System/blob/main/images/demo.png)
 
 ## 4. User Interface
 - **Homepage Screen**: [Details of visual changes and sounds]
