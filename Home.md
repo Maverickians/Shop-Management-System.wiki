@@ -42,4 +42,4 @@ The Smart Shop Management System is designed to streamline the operations of a r
 
 ## 6. Assets
 - **[Images](https://github.com/Maverickians/Shop-Management-System/blob/main/images)**
-- **Sounds**: [List of needed sounds]
+- [**Sounds**](https://github.com/Maverickians/Shop-Management-System/tree/main/Sounds)
