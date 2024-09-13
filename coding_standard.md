@@ -101,7 +101,12 @@ public void doSomething() {
  */
 public String getUserData(int userId) {
     // Logic to retrieve data
-}
+}   
+
+## [PDF document is here](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/Coding%20Standard%20(main).pdf)
+
+
+
 
 
 
