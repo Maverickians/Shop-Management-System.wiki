@@ -8,9 +8,9 @@ You can view the PDF here: [Meeting Document](https://github.com/Maverickians/Sh
 
 
 ### Meeting 1 Minutes
-[Download the PDF](https://github.com/your-username/your-repository/raw/main/documents/example.pdf)
-You can view the PDF here: [Meeting Document](https://github.com/your-username/your-repository/raw/main/docs/example.pdf)
+[Download the PDF](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/CSE_404_Meeting_Minutes_01.pdf)
+You can view the PDF here: [Meeting Document](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/CSE_404_Meeting_Minutes_01.pdf)
 ### Meeting 2 agenda
-[Download the PDF](https://github.com/your-username/your-repository/raw/main/documents/example.pdf)
-You can view the PDF here: [Meeting Document](https://github.com/your-username/your-repository/raw/main/docs/example.pdf)
+[Download the PDF](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/CSE_404_Meeting_Agenda_2.pdf)
+You can view the PDF here: [Meeting Document](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/CSE_404_Meeting_Agenda_2.pdf)
 ### Meeting 2 Minutes
