@@ -16,10 +16,10 @@
 - Select a documentation tool out of 2 choices.
 
 
-##Table  
+##
 | Actions         | Allocated Team Members     | Deadline    |
 |-----------------|----------------------------|-------------|
 | Coding Standard | MR, RHS, AJS                | 12/09/2024  |
 | Documentation   | MMM, MSH, MMR               | 12/09/2024  |  
 
-## [Download the Coding Standard PDF](https://github.com/YourUsername/YourRepository/raw/main/CodingStandard.pdf)
+## [Download the Coding Standard PDF](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/CSE_404_Meeting_Minutes_01.pdf)
