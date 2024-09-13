@@ -72,7 +72,7 @@ These conventions have been chosen because they break up names into readable wor
 
 The official Java style guide and most major frameworks (like Android) endorse PascalCase for classes and camelCase for methods/variables. Sticking to these conventions helps your code integrate smoothly with libraries, APIs, and other developers’ projects.
 
----
+
 
 ## Example for Layout (Braces):
 
@@ -85,12 +85,12 @@ public void doSomething() {
     }
 }  
 
----
+
 
 
 ##(Comments):
 
-```text
+
 
 
 /**
