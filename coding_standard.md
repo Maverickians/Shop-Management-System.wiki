@@ -84,3 +84,16 @@ public void doSomething() {
         // Do something else
     }
 }
+##(Comments):
+/**
+ * Retrieves user data based on the user ID.
+ *
+ * @param userId The ID of the user.
+ * @return User data as a String.
+ */
+public String getUserData(int userId) {
+    // Logic to retrieve data
+}
+
+
+
