@@ -1,12 +1,12 @@
 # Coding Standard
 
 ## Naming Convention:
+### Explanation why chosen:
 
-
-- **Classes**: Use PascalCase (capitalize the first letter of each word). Example: MainActivity, UserProfile.
-- **Methods**: Use camelCase (capitalize the first letter of each word except the first one). Example: getUserData(), loadSettings().
-- **Variable**: Use meaningful names in camelCase. Example: userName, orderId.
-- **Constant**: Use UPPER_CASE with underscores separating words. Example: MAX_USERS, DEFAULT_TIMEOUT.
+- **Classes**: Use PascalCase (capitalize the first letter of each word). Example: `MainActivity`, `UserProfile`.
+- **Methods**: Use camelCase (capitalize the first letter of each word except the first one). Example: `getUserData()`, `loadSettings()`.
+- **Variables**: Use meaningful names in camelCase. Example: `userName`, `orderId`.
+- **Constants**: Use UPPER_CASE with underscores separating words. Example: `MAX_USERS`, `DEFAULT_TIMEOUT`.
 
 ---
 
@@ -20,7 +20,7 @@
 - Place the opening brace on the same line as the declaration (K&R style).
 - Always use braces for `if`, `else`, `for`, `while`, and `do` statements, even if the block is a single line.
 
-
+#### [Example click here](#).
 
 ---
 
@@ -29,12 +29,12 @@
 - **Block comments**: Use `/* */` for longer descriptions.
 - **JavaDoc comments**: Use `/** */` to document classes, methods, and functions.
 
-
+#### [Example click here](#).
 
 ---
 
 ## Member Order:
-#### Link of why this order:
+### [Link of why this order](#):
 1. Constants
 2. Static Fields
 3. Instance Variables
@@ -72,43 +72,6 @@ These conventions have been chosen because they break up names into readable wor
 
 The official Java style guide and most major frameworks (like Android) endorse PascalCase for classes and camelCase for methods/variables. Sticking to these conventions helps your code integrate smoothly with libraries, APIs, and other developers’ projects.
 
+---
 
-
-## Example for Layout (Braces):
-
-```text
-public void doSomething() {
-    if (condition) {
-        // Do something
-    } else {
-        // Do something else
-    }
-}  
-
-
-
-
-##(Comments):
-
-
-
-
-/**
- * Retrieves user data based on the user ID.
- *
- * @param userId The ID of the user.
- * @return User data as a String.
- */
-public String getUserData(int userId) {
-    // Logic to retrieve data
-}   
-
-
-
-### [PDF document is here](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/Coding%20Standard%20(main).pdf)
-
-
-
-
-
-
+## [Download the Coding Standard PDF](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/Coding%20Standard%20(main).pdf)
