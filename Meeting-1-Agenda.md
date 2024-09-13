@@ -1,4 +1,4 @@
-# Meeting Agenda
+# *Meeting Agenda*
 
 **Date/Location:** 05-sept.-2024 at 11:22 in CSE203
 
