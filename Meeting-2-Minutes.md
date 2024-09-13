@@ -24,3 +24,7 @@
 |------|--------------------------|----------|
 | Research on which Android framework will be used | MR, RHS, MMM | 14/09/2024 |
 | Research on which SW Architecture will be used | AJH, MSH, MMR | 14/09/2024 |
+
+
+## PDF Document is [Here](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/CSE_404_Meeting_Minutes_02.pdf)
+
