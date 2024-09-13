@@ -8,7 +8,7 @@ Although its primary focus is on Python projects, it can be adapted to work with
 ### 2.1 Installation
 Install Sphinx using Python’s package manager:
 
-![Figure 2.1: Code for Install Sphinx](https://github.com/Maverickians/Shop-Management-System/wiki/w1.png)
+![Figure 2.1: Code for Install Sphinx](https://github.com/Maverickians/Shop-Management-System/blob/main/images/sphinx1.png)
 )
 
 ### 2.2 Project Initialization
@@ -23,7 +23,7 @@ You can generate Javadoc using Java tools, and then link or embed it into the Sp
 ### 2.5 Building Documentation
 Use the `make` commands to generate different formats:
 
-![Figure 2.2: Code for Building Documentation](https://github.com/Maverickians/Shop-Management-System/wiki/w2.png)
+![Figure 2.2: Code for Building Documentation](https://github.com/Maverickians/Shop-Management-System/blob/main/images/sphinx2.png)
 
 ---
 
@@ -66,5 +66,5 @@ While Sphinx can handle large projects, building documentation for very large co
 ---
 
 ### References
-- [Overview of Sphinx](https://github.com/Maverickians/Shop-Management-System/wiki/Overview_of_Sphinx.pdf)
+- [Overview of Sphinx](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/Overview_of_Sphinx.pdf)
 
