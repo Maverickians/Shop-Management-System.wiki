@@ -17,4 +17,4 @@
 - Allocate one/two team members to check documentation tool(s). They should come up with at least 1/2 tools (with a brief summary of the usage, advantages, and disadvantages) for source code level documentation.
 
 
-## [PDF link is here](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/CSE_404_Meeting_Agenda_1.pdf)
+## [PDF document is here](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/CSE_404_Meeting_Agenda_1.pdf)
