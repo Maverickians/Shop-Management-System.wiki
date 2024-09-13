@@ -1,7 +1,7 @@
 # Coding Standard
 
 ## Naming Convention:
-### Explanation why chosen:
+
 
 - **Classes**: Use PascalCase (capitalize the first letter of each word). Example: `MainActivity`, `UserProfile`.
 - **Methods**: Use camelCase (capitalize the first letter of each word except the first one). Example: `getUserData()`, `loadSettings()`.
@@ -20,7 +20,7 @@
 - Place the opening brace on the same line as the declaration (K&R style).
 - Always use braces for `if`, `else`, `for`, `while`, and `do` statements, even if the block is a single line.
 
-#### [Example click here](#).
+
 
 ---
 
@@ -29,12 +29,12 @@
 - **Block comments**: Use `/* */` for longer descriptions.
 - **JavaDoc comments**: Use `/** */` to document classes, methods, and functions.
 
-#### [Example click here](#).
+
 
 ---
 
 ## Member Order:
-### [Link of why this order](#):
+
 1. Constants
 2. Static Fields
 3. Instance Variables
