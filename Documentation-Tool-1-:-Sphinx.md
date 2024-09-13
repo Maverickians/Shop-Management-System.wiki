@@ -65,7 +65,8 @@ While Sphinx can handle large projects, building documentation for very large co
 ---
 
 ### References
-- [Overview of Sphinx](https://github.com/Shop-Management-System/docs/Sphinx.pdf)
+- [Overview of Sphinx](https://github.com/username/repository/blob/main/docs/Sphinx.pdf)
+
 
 
 - [Learn how to Install and Create Documentation using Sphinx](https://your-hosted-url/Sphinx_Copy_1.pdf)
