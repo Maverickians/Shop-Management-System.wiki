@@ -22,4 +22,4 @@
 | Coding Standard | MR, RHS, AJS                | 12/09/2024  |
 | Documentation   | MMM, MSH, MMR               | 12/09/2024  |  
 
-## [Download the Coding Standard PDF](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/CSE_404_Meeting_Minutes_01.pdf)
+## [Download the Meeting 1 Minutes](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/CSE_404_Meeting_Minutes_01.pdf)
