@@ -28,17 +28,10 @@ The Smart Shop Management System is designed to streamline the operations of a r
 ![demo image](https://github.com/Maverickians/Shop-Management-System/blob/main/images/demo.png)
 
 ## 4. User Interface
-- **Homepage Screen**: [Details of visual changes and sounds]
-- **Main Menu**: [Details of visual changes and sounds]
-- **Options**: [Details of visual changes and sounds]
-- **Login**: [Details of visual changes and sounds]
-- **Breaking News**: [Details of visual changes and sounds]
-- **Closing Credits**: [Details of visual changes and sounds]
+
 
 ## 5. Usage
-- **User Login**: [Description of the mechanics and flow]
-- **Legal Checkout**: [Description of the mechanics and flow]
-- [Other actions]: [Description of the mechanics and flow]
+
 
 ## 6. Assets
 - [**Images**](https://github.com/Maverickians/Shop-Management-System/blob/main/images)
