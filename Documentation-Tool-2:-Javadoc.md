@@ -78,6 +78,8 @@ PDF, ePub), other tools or converters are required, adding complexity.
 ## 4.3 Learning Curve for Custom Tags
 Although Javadoc comments follow a straightforward format, understanding how to properly use
 tags like @param, @throws, or @deprecated may take time, especially for developers
+
+[Here is the PDF](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/Documentation%20Tool%202%20javadoc.pdf)
 unfamiliar with the tool.
 ## 4.4 Manual Comment Maintenance
 While Javadoc automatically generates documentation from comments, developers are
