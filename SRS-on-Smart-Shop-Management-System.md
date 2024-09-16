@@ -1,8 +1,8 @@
 <div align="center">
 
 # Software Requirements Specification
-## for
-### Smart Shop Management System
+### for
+# Smart Shop Management System
 
 **Prepared by:**
 - Mamunur Roshid (371)
