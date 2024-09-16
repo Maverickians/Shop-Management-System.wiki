@@ -205,3 +205,170 @@ Assumes that the tailored information in the SRS accurately addresses the specif
 
 ### Aligned Objectives
 Assumes that the information provided in the SRS accurately aligns with the objectives and expectations of developers, testers, and project managers.
+
+# Requirements
+
+## Functional Requirements
+
+### Providing Customer Notifications
+As a **Customer**, I want to get notified if the products that I bought earlier have a discount on them on a particular day so that I can decide if I want to purchase them again.
+
+**Success:**
+1. Notifications are sent to customers when products they previously bought go on discount.
+2. Customers can decide to repurchase discounted products based on the notifications.
+3. After a purchase, if the customer’s tier changes, they will be notified and receive discounts accordingly.
+
+**Failure:**
+1. If the notification system fails, customers do not receive alerts about discounts on previously purchased products.
+2. Customers miss out on potential savings due to lack of timely notifications.
+3. If the system fails to notify customers about tier changes, they may not receive the appropriate discounts.
+
+### Transaction Notifications and Text Receipts
+As a **Customer**, I want to receive a text receipt on my phone every time I complete a transaction with the shop, so that I can have a complete and accessible record of my transaction for my records.
+
+**Success:**
+1. Both the customer and the store manager receive accurate and timely notifications for each completed transaction. Notifications contain all relevant transaction details, including item descriptions, amounts, and transaction times.
+2. Customers receive text receipts promptly after the transaction is completed. Text receipts include comprehensive information, such as the transaction date, itemized list of purchases, total amount spent, and any applicable taxes or discounts.
+3. Notifications and text receipts are sent reliably and without significant delays, ensuring customers and managers have immediate access to transaction details.
+
+**Failure:**
+1. Notifications are not sent to either the customer or the store manager, or the notifications contain incomplete or incorrect information. Notifications are delayed or fail to reach the intended recipients.
+2. Customers do not receive text receipts after transactions, or the text receipts contain incorrect or incomplete information. Text receipts are delayed or not delivered to the customer’s phone.
+3. The information in the notifications or text receipts does not match the actual transaction details, leading to discrepancies and confusion.
+4. There are frequent issues with the delivery of notifications or text receipts due to technical failures, network issues, or incorrect contact details.
+
+### Customer Profile Access and Information Management
+As a **Customer**, I want to view my profile so that I have access to my basic information related to the shop.
+
+**Success:**
+1. Customers can view their profile and access their basic information related to the shop.
+2. Customers can see all their purchase history, total purchases, and tier level.
+3. Customers can update their personal information such as name, email, and contact number.
+4. Customers can view their loyalty points and rewards.
+5. Customers can see their saved payment methods for quicker checkouts.
+6. Customers can access their order tracking information for recent purchases.
+
+**Failure:**
+1. If the profile view fails to load, customers are unable to access their basic information, purchase history, total purchases, and tier level.
+2. If the system fails to update personal information, customers may not have the latest details reflected in their profile.
+3. If loyalty points and rewards are not displayed correctly, customers may not be aware of their benefits.
+4. If saved payment methods are not accessible, customers may face delays during checkout.
+5. If order tracking information is not available, customers may not be able to track their recent purchases.
+6. If the wishlist management fails, customers may not be able to view or update their wishlist items.
+
+### Payment Processing
+As a **Customer**, I want to make payments using various methods so that I can complete my purchase conveniently.
+
+**Success:**
+1. Payments are successfully processed, and receipts are issued.
+2. Users can view and manage their payment history accurately.
+3. After a successful payment, a loyalty point will be added to the customer’s profile.
+4. An SMS notification will be sent to the customer confirming the payment.
+5. A summary of the transaction will be sent to the manager.
+6. The stock of each product will be updated on the system.
+
+**Failure:**
+1. Payment failures (e.g., declined card) prompt error messages and offer alternative payment options.
+2. If the total payable amount is not paid, the decision will be based on the customer’s tier.
+3. Refunds and adjustments are handled according to store policies.
+
+### Receiving Return/Refund Request from Customer for Damaged Items
+As a **Customer**, I want to return products and receive refunds or exchanges according to store policies so that I can resolve issues with my purchases.
+
+**Success:**
+1. Returns are accepted and processed within the allowed timeframes, with appropriate refunds or exchanges issued.
+2. Communication regarding the status of returns is clear and timely.
+3. If the customer is a diamond tier member, they are entitled to receive a refund instead of an exchange if they wish so.
+4. The refund amount will be variable according to the product type and customer tier and how long the refund request is imposed after the purchase. (These terms will be set and may be subject to change as the manager sees fit).
+
+**Failure:**
+1. Returns outside the allowed timeframes or for items not meeting the return criteria are rejected with explanations.
+2. Return requests are handled based on the condition of the product and customer tier.
+3. Low tier customers do not receive a refund but need to buy alternative products.
+
+### Provisioning the Store with Supplies
+As a **Data Entry Operator**, I want to assign an ID number to each new supply when restocking so that the product details can be easily tracked and managed in the store's inventory system.
+
+**Success:**
+1. The system allows the sales representative to input a unique ID number for each new supply.
+2. The ID number is associated with the product details in the inventory system.
+3. The product details are accurately updated in the system with the new ID.
+
+**Failure:**
+1. If the system fails to accept or properly store the unique ID number, the supply details are not recorded correctly.
+2. If the product details are not updated or associated with the ID number, it leads to inaccuracies in inventory tracking.
+3. In case of duplicate ID numbers or system errors, the sales representative receives an appropriate error message to address the issue.
+
+### Returning Defective Products to the Vendor
+As a **Store Manager**, I want to return damaged goods to the vendor before they are shelved, so that the store is not burdened with unsellable items.
+
+**Success:**
+1. The system allows managers to successfully initiate returns and specify reasons for the return.
+2. Inventory is updated in real-time when the return is processed.
+3. Notifications are sent to both the vendor and the store manager once the return is initiated and completed.
+4. The system provides clear tracking of return status (e.g., initiated, shipped, completed) at each stage.
+5. The system correctly processes compliant return requests based on store policies.
+6. Accurate records of the returns are generated for future audits.
+
+**Failure:**
+1. The system fails to initiate a return request, preventing the return of damaged goods.
+2. Inventory is not updated correctly, resulting in inaccurate stock levels.
+3. Notifications to the vendor or manager fail, causing a lack of communication and delays in the return process.
+4. The system approves returns that do not comply with store policies, leading to unnecessary or invalid returns.
+5. Incorrect or partial returns are not flagged or addressed, leading to discrepancies in the return process.
+6. The system does not provide return status tracking, leaving the return's progress unknown to both the vendor and manager.
+
+### Administration of Loyalty Points and Discount Programs
+As a **Customer**, I want to earn loyalty points for every dollar spent and use them for discounts on future purchases so that I can benefit from discounts based on my accumulated points and membership level.
+
+**Success:**
+1. The system automatically adds 1 loyalty point for every taka spent during a purchase.
+2. The total loyalty points are updated in the customer’s profile immediately after the purchase.
+3. Customers can use loyalty points when their balance is 100 or more.
+4. For 100 loyalty points, a \$100 discount is applied to the purchase.
+5. For platinum members, 105 loyalty points earn a \$105 discount.
+6. For crown members, 110 loyalty points earn a \$110 discount.
+7. The discount is applied based on the customer’s membership level (standard, platinum, or crown) and the points they have available.
+8. The system correctly identifies the membership level and applies the appropriate discount amount.
+
+**Failure:**
+1. If the system fails to add loyalty points accurately for each dollar spent, the customer’s profile does not reflect the correct points balance.
+2. If the system does not allow redemption of points below the 100-point threshold or fails to apply the discount correctly based on membership level, customers will not receive the intended benefits.
+3. Errors occur if the discount amounts for platinum or crown members are not applied correctly, leading to incorrect discount application.
+4. In case of a system malfunction or miscalculation, the discount applied might not match the customer’s available points or membership benefits, leading to dissatisfaction and potential disputes.
+
+### Purchasing and Redeeming Gift Cards
+As a **Customer**, I want to buy a gift card for someone and provide their contact number so that the gift card value is added to their profile, and both the giver and receiver earn loyalty points, so that both I and the recipient benefit from additional loyalty points, and the recipient can use the gift card value for discounts on their purchases.
+
+**Success:**
+1. The system allows the customer to purchase a gift card and enter the recipient’s contact number.
+2. The gift card value is added to the recipient’s profile upon purchase.
+3. Both the buyer and the recipient receive 20 loyalty points each as a reward for the gift card transaction.
+4. The recipient’s profile is updated with the gift card value, which can be used for discounts on future purchases.
+5. The recipient can redeem the gift card for discounts according to its value, as with any other store credit.
+6. The system correctly awards 20 loyalty points to both the customer who purchases the gift card and the recipient.
+7. The points are added to their respective profiles immediately upon the completion of the gift card purchase.
+
+**Failure:**
+1. If the system fails to record the recipient’s contact number or add the gift card value to their profile, the recipient will not receive the intended benefits.
+2. If the loyalty points are not correctly awarded to both the buyer and recipient, the intended reward for the transaction is lost.
+3. If the gift card value is not properly applied to the recipient’s profile or is not redeemable, the recipient cannot use it for discounts.
+4. Errors in applying the gift card value can result in incorrect discount amounts or failed transactions.
+5. If the system does not credit the 20 loyalty points to both the giver and the receiver, the loyalty reward for purchasing and receiving the gift card will not be realized, leading to dissatisfaction.
+
+### Tier-Based Customer Privileges
+As a **Customer**, I want to receive special deals and privileges based on my customer tier, so that I can benefit from tailored offers and discounts.
+
+**Success:**
+1. Accurate Tier Benefits: Customers are correctly assigned to their respective tiers, and discounts and privileges are applied accurately.
+2. Immediate Updates: Changes in a customer’s tier status are immediately reflected in the system, ensuring they receive appropriate benefits without delay.
+3. Customer Awareness: Notifications about tier changes, upcoming deals, and exclusive privileges are effectively communicated to customers.
+4. Visible and Accessible Deals: All tier-based deals and benefits are visible during the shopping and checkout process, enhancing customer satisfaction.
+
+**Failure:**
+1. Incorrect Tier Assignment: Customers are incorrectly placed in the wrong tier, leading to misapplied discounts or missed benefits.
+2. Delayed Tier Updates: Changes in tier status are not reflected immediately, causing delays in providing benefits to eligible customers.
+3. Lack of Communication: Customers do not receive notifications about their tier status or upcoming tier-based promotions, causing confusion or dissatisfaction.
+4. Inaccessible Tier-Based Deals: Tier-based discounts or offers are not visible or applied during checkout, leading to customer frustration.
+
+
