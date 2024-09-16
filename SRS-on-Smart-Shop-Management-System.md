@@ -1,3 +1,29 @@
+<div align="center">
+
+# Software Requirements Specification
+## for
+### Smart Shop Management System
+
+**Prepared by:**
+- Mamunur Roshid (371)
+- Md. Shakhawat Hosen (376)
+- Md. Mahfuz Molla (395)
+- Ali Jakey Shariar (397)
+- Mahammad Rokibul Hasan Shanto (400)
+- Mahfuzur Rahman (404)
+
+**Department of Computer Science and Engineering**
+**Jahangirnagar University**
+**Savar, Dhaka-1342, Bangladesh**
+
+**Submission Date:** 16 September, 2024
+
+</div>
+
+
+
+
+
 # Introduction
 ## Purpose
 The purpose of this SRS document is to provide a detailed description of the software system designed for a super shop. The system aims to manage various aspects of supermarket operations, including purchasing, stock management, payment processing, customer tier management, return and reimbursement processes, and loyalty points. This document will guide the development and ensure all stakeholder requirements are met effectively.
