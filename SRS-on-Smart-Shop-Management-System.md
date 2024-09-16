@@ -95,7 +95,6 @@ The development and implementation of the Smart Shop Management System involve s
 
 
 # Overall Description
-\label{Overall Description}
 
 ## User Classes and Characteristics
 - **Branch Managers**: Responsible for configuring deals and discounts, overseeing store operations, and ensuring smooth functioning of the store. They also monitor sales performance and manage staff schedules.
@@ -371,4 +370,121 @@ As a **Customer**, I want to receive special deals and privileges based on my cu
 3. Lack of Communication: Customers do not receive notifications about their tier status or upcoming tier-based promotions, causing confusion or dissatisfaction.
 4. Inaccessible Tier-Based Deals: Tier-based discounts or offers are not visible or applied during checkout, leading to customer frustration.
 
+## Manager’s Observation and Authority
+
+As a **Manager**, I want to view customer profiles and purchase records, add daily deals, receive product restocking suggestions based on weather forecasts and sales trends, and see all customer requests and complaints so that I can effectively manage the store’s operations, make informed restocking decisions, enhance customer satisfaction, and optimize sales strategies.
+
+**Success:**
+1. The system allows the manager to access and view the profile information of all registered customers.
+2. The manager can view detailed purchase records for any customer, including transaction dates, items bought, amounts spent, and any discounts or loyalty points used.
+3. The manager can create and add daily deals to the system, specifying the products on offer and the discount rates.
+4. Daily deals are updated in real-time and visible to all customers through the store’s sales channels.
+5. The system also highlights high-demand products (“hot cakes”) that are selling quickly and need to be replenished.
+6. All customer requests and complaints are displayed to the manager.
+7. The manager can view details of each request or complaint and track their resolution status.
+
+**Failure:**
+1. If the system fails to display accurate or complete profile information and purchase records, the manager cannot effectively manage customer data and track transactions.
+2. If the system encounters issues while adding or updating daily deals, the promotions may not be visible to customers, affecting sales and customer engagement.
+3. If the system’s recommendations for restocking are incorrect or not provided in a timely manner, it may lead to stock shortages or overstocking of products, impacting sales and customer satisfaction.
+4. If high-demand products are not correctly identified, the store might miss opportunities for increased sales.
+5. If customer requests and complaints are not properly displayed or tracked, the manager cannot address issues promptly, leading to potential customer dissatisfaction and unresolved problems.
+
+## Review and Feedback
+
+As a **Customer or Employee**, I want to leave reviews and feedback and make requests, so that I can provide input on my experiences and receive support as needed.
+
+**Success:**
+1. Customers and employees can submit their reviews, feedback, and requests without errors, and the system successfully stores and categorizes them.
+2. Reviews and requests are acknowledged within 24 hours of submission, with an initial status update provided.
+3. Requests are resolved within the specified time frame (e.g., within 3 business days), and users receive clear resolutions or feedback.
+4. Users receive timely notifications about the status and outcome of their submissions, including any required actions or resolutions.
+5. Users can access a complete history of their reviews, feedback, and requests, including status updates and resolution details.
+
+**Failure:**
+1. Errors occur during the submission of reviews, feedback, or requests, preventing users from providing their input.
+2. Feedback or requests are not acknowledged or addressed in a timely manner, leading to user dissatisfaction.
+3. Users do not receive updates or notifications about the status of their submissions, causing confusion and frustration.
+4. The system fails to track or display the history of feedback and requests, hindering accountability and opportunities for improvement.
+
+# Non Functional Requirements
+
+## Performance
+
+### Response Time
+The system should respond to user actions, such as updating inventory or processing transactions, within 2 seconds to ensure a smooth user experience.
+
+### Transaction Processing
+Payment and transaction processes, including product purchases and returns, should be completed efficiently. While actual processing may not be instantaneous due to offline constraints, the system should provide immediate feedback to users on the status of their transactions.
+
+### System Load Handling
+The system should handle up to 10,000 transactions per day, ensuring smooth operations and minimizing delays during high usage periods.
+
+## Security
+
+### Data Encryption
+All sensitive data, including user credentials and payment information, should be encrypted using AES-256 encryption to protect against unauthorized access.
+
+### Authentication
+The system must implement secure authentication mechanisms, including support for multi-factor authentication (MFA), to enhance account security.
+
+### Access Control
+Role-based access control (RBAC) should be enforced to ensure users have access only to the features and data appropriate to their roles, preventing unauthorized access.
+
+## Usability
+
+### User Interface
+The user interface should be intuitive and easy to navigate, with a consistent design and user experience across all pages and functionalities.
+
+### Accessibility
+The system should comply with WCAG 2.1 standards to ensure accessibility for users with disabilities, providing an inclusive experience for all users.
+
+### Help and Support
+Users should have access to comprehensive help documentation and support options, including live chat and email support, to assist with any issues or questions.
+
+## Reliability
+
+### System Uptime
+The system should achieve 99.9% uptime, ensuring high availability and minimal disruption for users.
+
+### Backup and Recovery
+Regular backups of critical data should be performed, and a robust recovery plan should be in place to restore data in the event of a system failure.
+
+### Error Handling
+The system should log errors and provide meaningful, user-friendly error messages, while ensuring that sensitive information is not exposed to users.
+
+## Compatibility
+
+### Browser Support
+The system should be compatible with the latest versions of major web browsers, including Chrome, Firefox, Safari, and Edge, to ensure broad accessibility.
+
+### Mobile Compatibility
+The system should be responsive and fully functional on mobile devices, including smartphones and tablets, to accommodate users accessing the system on various devices.
+
+## Maintainability
+
+### Code Quality
+The system should adhere to established coding standards and best practices to ensure code readability, maintainability, and ease of future development.
+
+### Documentation
+Comprehensive documentation should be provided for both end-users and developers, including user guides and API documentation, to facilitate understanding and system maintenance.
+
+### Modularity
+The system should be designed in a modular fashion, allowing for easy updates and integration of new features without disrupting existing functionalities.
+
+## Performance Monitoring
+
+### Monitoring Tools
+The system should integrate with performance monitoring tools to track key metrics and system health, enabling proactive management.
+
+### Alerts
+Automated alerts should be configured to notify administrators of critical issues, such as server downtime or performance bottlenecks, to enable prompt resolution.
+
+## Data Integrity
+
+### Consistency
+The system should ensure data consistency across all components, including inventory, user profiles, and transaction records, to maintain accuracy and reliability.
+
+### Validation
+Input validation should be enforced to prevent incorrect or malicious data from being entered into the system, ensuring data integrity and security.
 
