@@ -104,25 +104,25 @@ The development and implementation of the Smart Shop Management System involve s
 3. **Scalability**: The system must be able to handle increasing amounts of data and users as the business grows. Failure to scale effectively could impact performance and user satisfaction.
 4. **Technology Obsolescence**: Rapid changes in technology could render parts of the system obsolete, requiring additional time and resources for updates.
 
-### Operational Risks
+### 1.4.2 Operational Risks
 1. **User Adoption**: Ensuring that all users, including managers, employees, and customers, are adequately trained and comfortable using the system is essential. Resistance to change could hinder the system's effectiveness.
 2. **Maintenance and Support**: Ongoing maintenance and support are necessary to address any issues that arise post-deployment. Inadequate support could lead to prolonged downtimes and user dissatisfaction.
 3. **Vendor Dependence**: Relying on third-party vendors for certain components or services could pose risks if the vendor fails to deliver as expected or goes out of business.
 
-### Project Management Risks
+### 1.4.3 Project Management Risks
 1. **Scope Creep**: Uncontrolled changes or additions to the project scope can lead to delays, increased costs, and resource strain.
 2. **Resource Allocation**: Ensuring that the project has sufficient resources, including skilled personnel and budget, is crucial. Misallocation or shortages could impact project timelines and quality.
 3. **Timeline Adherence**: Meeting project deadlines is essential for timely delivery. Any delays in the project schedule could affect the overall success of the system.
 
-### External Risks
+### 1.4.4 External Risks
 1. **Regulatory Compliance**: The system must comply with relevant laws and regulations. Non-compliance could result in legal penalties and operational disruptions.
 2. **Market Changes**: Changes in the market environment, such as new competitors or shifts in customer preferences, could impact the system's relevance and effectiveness.
 3. **Economic Factors**: Economic downturns or fluctuations could affect the project's budget and the overall business environment.
 
 
-# Overall Description
+# 2 Overall Description
 
-## User Classes and Characteristics
+## 2.1 User Classes and Characteristics
 - **Branch Managers**: Responsible for configuring deals and discounts, overseeing store operations, and ensuring smooth functioning of the store. They also monitor sales performance and manage staff schedules.
 - **Sales Staff**: Handle customer transactions, manage returns, and provide customer service. They assist customers with their purchases, answer queries, and ensure a pleasant shopping experience.
 - **Warehouse Staff**: Manage inventory and stock levels, including adding new supplies and removing outdated or damaged items. They ensure that the inventory is well-organized and up-to-date.
@@ -130,30 +130,30 @@ The development and implementation of the Smart Shop Management System involve s
 - **System Administrators**: Maintain the system, manage user permissions, and handle technical issues. They ensure that the system is secure, up-to-date, and running smoothly.
 - **Data Entry Operators**: Add products to the inventory, update product information, and ensure that the inventory data is accurate and current. They play a crucial role in maintaining the integrity of the inventory database.
 
-## User Needs
+## 2.2 User Needs
 
 The Smart Shop Management System is designed to meet the needs of various users, including managers, employees, and customers. The following are the key user needs identified for this system:
 
-### Managers
+### 2.2.1 Managers
 1. **Inventory Control**: Managers need the ability to track and manage inventory levels in real-time, ensuring that stock is always up-to-date and preventing stockouts.
 2. **Sales Monitoring**: Managers require tools to monitor sales performance, generate sales reports, and analyze sales data to make informed business decisions.
 3. **Customer Insights**: Access to detailed customer profiles and purchase histories to tailor marketing strategies and improve customer satisfaction.
 4. **Operational Efficiency**: Tools to streamline daily operations, including managing employee schedules, processing returns, and handling vendor relationships.
 5. **Security and Compliance**: Ensuring that the system complies with relevant regulations and that sensitive data is protected.
 
-### Employees
+### 2.2.2 Employees
 1. **Ease of Use**: A user-friendly interface that allows employees to quickly learn and efficiently use the system for tasks such as sales processing and inventory management.
 2. **Task Management**: Tools to manage daily tasks, including restocking shelves, processing transactions, and handling customer inquiries.
 3. **Support and Training**: Access to training materials and support resources to help employees effectively use the system and resolve any issues that arise.
 
-### Customers
+### 2.2.3 Customers
 1. **Seamless Shopping Experience**: A smooth and efficient shopping experience, both in-store and online, with easy access to product information and availability.
 2. **Personalized Offers**: Receiving personalized offers and discounts based on their purchase history and loyalty tier.
 3. **Loyalty Program**: A robust loyalty program that rewards customers for their purchases and encourages repeat business.
 4. **Customer Support**: Access to responsive customer support for any issues or inquiries related to their shopping experience.
 5. **Notifications and Alerts**: Receiving timely notifications about new products, special deals, and important updates.
 
-## Operating Environment
+## 2.3 Operating Environment
 ### Hardware Requirements
 - **Android Devices:** The system should be compatible with a range of Android devices, including smartphones and tablets.
 - **Peripheral Devices:** The system should support integration with peripheral devices such as:
@@ -167,75 +167,75 @@ The Smart Shop Management System is designed to meet the needs of various users,
 ### Network Requirements
 - **Internet Connectivity:** The system should operate over a secure and reliable internet connection to ensure data integrity and availability.
 
-## Constraints
-### Security Constraints
+## 2.4 Constraints
+### 2.4.1 Security Constraints
 - The system must ensure that all sensitive data, including customer information and payment details, are encrypted during transmission and storage using industry-standard encryption protocols.
 - Authentication processes must support multi-factor authentication (MFA) for administrators and managers to enhance security.
 - All user sessions must automatically expire after a period of inactivity to prevent unauthorized access.
 - Access to customer data and financial information is restricted based on user roles (e.g., managers can view revenue, but employees cannot).
 
-### Performance Constraints
+### 2.4.2 Performance Constraints
 - The system must be able to handle at least 1,000 concurrent users without significant degradation in performance.
 - Response times for key user actions (e.g., adding items to the cart, checking out, and viewing product details) should not exceed 3 seconds under normal operating conditions.
 - Inventory updates must be processed in real time to prevent discrepancies between available stock and customer purchases.
 
-### Usability Constraints
+### 2.4.3 Usability Constraints
 - The system must be accessible via desktop, tablet, and mobile devices, ensuring responsive design for various screen sizes.
 - User interface elements must comply with accessibility standards (e.g., WCAG 2.1) to ensure that customers with disabilities can use the platform without barriers.
 - The system must offer a multilingual interface to cater to a diverse user base.
 
-### Data Storage and Integrity Constraints
+### 2.4.4 Data Storage and Integrity Constraints
 - All customer transaction data, including order history, must be stored for at least five years for auditing and legal compliance.
 - Inventory data must be stored with high accuracy, and any system failure must not result in data loss. Regular backups must be maintained to recover from potential data corruption or loss.
 - The system should prevent the duplication of records for customer accounts, orders, or product inventory.
 
-### Legal and Compliance Constraints
+### 2.4.5 Legal and Compliance Constraints
 - All financial transactions must follow relevant tax laws and generate appropriate reports for taxation and auditing purposes.
 - Return and refund policies implemented in the system must adhere to the store's legal obligations and local consumer protection laws.
 
-### Operational Constraints
+### 2.4.6 Operational Constraints
 - The system must be available 24/7, with planned maintenance occurring during non-peak hours and users being notified in advance of any downtime.
 - The system must integrate with existing payment gateways, ensuring compatibility with major credit cards, digital wallets, and other payment options.
 
-### Third-Party Integration Constraints
+### 2.4.7 Third-Party Integration Constraints
 - The system must be able to integrate seamlessly with third-party vendor systems to manage product returns and inventory replenishment.
 - Integration with loyalty program services and gift card providers must follow external system specifications and ensure compatibility.
 
-### Scalability Constraints
+### 2.4.8 Scalability Constraints
 - The system must be scalable to accommodate an expanding customer base and increasing sales volume without requiring significant modifications.
 - The architecture must support the addition of new features (e.g., new loyalty programs, discounts) without major rework.
 
-### Time Constraints
+### 2.4.9 Time Constraints
 - The system must process returns and refund requests within 24 hours of customer submission.
 - Any offers, promotions, or loyalty points must be updated in real time across the platform.
 
-## Assumptions
+## 2.5 Assumptions
 
 The Software Requirement Specification (SRS) is based on the following assumptions:
 
-### User Participation
+### 2.5.1 User Participation
 Assumes that users, including managers and customers, will actively participate in platform activities, such as managing accounts and performing transactions. This assumption forms the basis for the seamless borrowing and lending processes envisioned for the smart shop management system. Managers will handle regular stocking of inventory, allow transactions to happen, offer daily deals, and return damaged/expired goods to vendors. Customers will buy products, receive notifications, and enjoy other privileges.
 
-### User Proficiency
+### 2.5.2 User Proficiency
 Assumes that managers, employees, and customers have a basic understanding of the system developed for them, allowing them to navigate and utilize the system effectively.
 
-### Administrator Authority
+### 2.5.3 Administrator Authority
 Assumes that administrators have the necessary skills and authority to manage and monitor all aspects of the shop management system, ensuring a compliant user base.
 
-### Document Accessibility
+### 2.5.4 Document Accessibility
 Assumes that all intended users have access to the SRS and can comprehend its content effectively, fostering a unified understanding of the project.
 
-### Document Relevance
+### 2.5.5 Document Relevance
 Assumes that the tailored information in the SRS accurately addresses the specific needs and concerns of each stakeholder group.
 
-### Aligned Objectives
+### 2.5.6 Aligned Objectives
 Assumes that the information provided in the SRS accurately aligns with the objectives and expectations of developers, testers, and project managers.
 
-# Requirements
+# 3 Requirements
 
-## Functional Requirements
+## 3.1 Functional Requirements
 
-### Providing Customer Notifications
+### 3.1.1 Providing Customer Notifications
 As a **Customer**, I want to get notified if the products that I bought earlier have a discount on them on a particular day so that I can decide if I want to purchase them again.
 
 **Success:**
@@ -248,7 +248,7 @@ As a **Customer**, I want to get notified if the products that I bought earlier 
 2. Customers miss out on potential savings due to lack of timely notifications.
 3. If the system fails to notify customers about tier changes, they may not receive the appropriate discounts.
 
-### Transaction Notifications and Text Receipts
+### 3.1.2 Transaction Notifications and Text Receipts
 As a **Customer**, I want to receive a text receipt on my phone every time I complete a transaction with the shop, so that I can have a complete and accessible record of my transaction for my records.
 
 **Success:**
@@ -262,7 +262,7 @@ As a **Customer**, I want to receive a text receipt on my phone every time I com
 3. The information in the notifications or text receipts does not match the actual transaction details, leading to discrepancies and confusion.
 4. There are frequent issues with the delivery of notifications or text receipts due to technical failures, network issues, or incorrect contact details.
 
-### Customer Profile Access and Information Management
+### 3.1.3 Customer Profile Access and Information Management
 As a **Customer**, I want to view my profile so that I have access to my basic information related to the shop.
 
 **Success:**
@@ -281,7 +281,7 @@ As a **Customer**, I want to view my profile so that I have access to my basic i
 5. If order tracking information is not available, customers may not be able to track their recent purchases.
 6. If the wishlist management fails, customers may not be able to view or update their wishlist items.
 
-### Payment Processing
+### 3.1.4 Payment Processing
 As a **Customer**, I want to make payments using various methods so that I can complete my purchase conveniently.
 
 **Success:**
@@ -297,7 +297,7 @@ As a **Customer**, I want to make payments using various methods so that I can c
 2. If the total payable amount is not paid, the decision will be based on the customer’s tier.
 3. Refunds and adjustments are handled according to store policies.
 
-### Receiving Return/Refund Request from Customer for Damaged Items
+### 3.1.5 Receiving Return/Refund Request from Customer for Damaged Items
 As a **Customer**, I want to return products and receive refunds or exchanges according to store policies so that I can resolve issues with my purchases.
 
 **Success:**
@@ -311,7 +311,7 @@ As a **Customer**, I want to return products and receive refunds or exchanges ac
 2. Return requests are handled based on the condition of the product and customer tier.
 3. Low tier customers do not receive a refund but need to buy alternative products.
 
-### Provisioning the Store with Supplies
+### 3.1.6 Provisioning the Store with Supplies
 As a **Data Entry Operator**, I want to assign an ID number to each new supply when restocking so that the product details can be easily tracked and managed in the store's inventory system.
 
 **Success:**
@@ -324,7 +324,7 @@ As a **Data Entry Operator**, I want to assign an ID number to each new supply w
 2. If the product details are not updated or associated with the ID number, it leads to inaccuracies in inventory tracking.
 3. In case of duplicate ID numbers or system errors, the sales representative receives an appropriate error message to address the issue.
 
-### Returning Defective Products to the Vendor
+### 3.1.7 Returning Defective Products to the Vendor
 As a **Store Manager**, I want to return damaged goods to the vendor before they are shelved, so that the store is not burdened with unsellable items.
 
 **Success:**
@@ -343,7 +343,7 @@ As a **Store Manager**, I want to return damaged goods to the vendor before they
 5. Incorrect or partial returns are not flagged or addressed, leading to discrepancies in the return process.
 6. The system does not provide return status tracking, leaving the return's progress unknown to both the vendor and manager.
 
-### Administration of Loyalty Points and Discount Programs
+### 3.1.8 Administration of Loyalty Points and Discount Programs
 As a **Customer**, I want to earn loyalty points for every dollar spent and use them for discounts on future purchases so that I can benefit from discounts based on my accumulated points and membership level.
 
 **Success:**
@@ -362,7 +362,7 @@ As a **Customer**, I want to earn loyalty points for every dollar spent and use 
 3. Errors occur if the discount amounts for platinum or crown members are not applied correctly, leading to incorrect discount application.
 4. In case of a system malfunction or miscalculation, the discount applied might not match the customer’s available points or membership benefits, leading to dissatisfaction and potential disputes.
 
-### Purchasing and Redeeming Gift Cards
+### 3.1.9 Purchasing and Redeeming Gift Cards
 As a **Customer**, I want to buy a gift card for someone and provide their contact number so that the gift card value is added to their profile, and both the giver and receiver earn loyalty points, so that both I and the recipient benefit from additional loyalty points, and the recipient can use the gift card value for discounts on their purchases.
 
 **Success:**
@@ -381,7 +381,7 @@ As a **Customer**, I want to buy a gift card for someone and provide their conta
 4. Errors in applying the gift card value can result in incorrect discount amounts or failed transactions.
 5. If the system does not credit the 20 loyalty points to both the giver and the receiver, the loyalty reward for purchasing and receiving the gift card will not be realized, leading to dissatisfaction.
 
-### Tier-Based Customer Privileges
+### 3.1.10 Tier-Based Customer Privileges
 As a **Customer**, I want to receive special deals and privileges based on my customer tier, so that I can benefit from tailored offers and discounts.
 
 **Success:**
@@ -396,7 +396,7 @@ As a **Customer**, I want to receive special deals and privileges based on my cu
 3. Lack of Communication: Customers do not receive notifications about their tier status or upcoming tier-based promotions, causing confusion or dissatisfaction.
 4. Inaccessible Tier-Based Deals: Tier-based discounts or offers are not visible or applied during checkout, leading to customer frustration.
 
-## Manager’s Observation and Authority
+## 3.1.11 Manager’s Observation and Authority
 
 As a **Manager**, I want to view customer profiles and purchase records, add daily deals, receive product restocking suggestions based on weather forecasts and sales trends, and see all customer requests and complaints so that I can effectively manage the store’s operations, make informed restocking decisions, enhance customer satisfaction, and optimize sales strategies.
 
@@ -416,7 +416,7 @@ As a **Manager**, I want to view customer profiles and purchase records, add dai
 4. If high-demand products are not correctly identified, the store might miss opportunities for increased sales.
 5. If customer requests and complaints are not properly displayed or tracked, the manager cannot address issues promptly, leading to potential customer dissatisfaction and unresolved problems.
 
-## Review and Feedback
+## 3.1.12 Review and Feedback
 
 As a **Customer or Employee**, I want to leave reviews and feedback and make requests, so that I can provide input on my experiences and receive support as needed.
 
@@ -433,9 +433,9 @@ As a **Customer or Employee**, I want to leave reviews and feedback and make req
 3. Users do not receive updates or notifications about the status of their submissions, causing confusion and frustration.
 4. The system fails to track or display the history of feedback and requests, hindering accountability and opportunities for improvement.
 
-# Non Functional Requirements
+# 3.2 Non Functional Requirements
 
-## Performance
+## 3.2.1 Performance
 
 ### Response Time
 The system should respond to user actions, such as updating inventory or processing transactions, within 2 seconds to ensure a smooth user experience.
@@ -446,7 +446,7 @@ Payment and transaction processes, including product purchases and returns, shou
 ### System Load Handling
 The system should handle up to 10,000 transactions per day, ensuring smooth operations and minimizing delays during high usage periods.
 
-## Security
+## 3.2.2 Security
 
 ### Data Encryption
 All sensitive data, including user credentials and payment information, should be encrypted using AES-256 encryption to protect against unauthorized access.
@@ -457,7 +457,7 @@ The system must implement secure authentication mechanisms, including support fo
 ### Access Control
 Role-based access control (RBAC) should be enforced to ensure users have access only to the features and data appropriate to their roles, preventing unauthorized access.
 
-## Usability
+## 3.2.3 Usability
 
 ### User Interface
 The user interface should be intuitive and easy to navigate, with a consistent design and user experience across all pages and functionalities.
@@ -468,7 +468,7 @@ The system should comply with WCAG 2.1 standards to ensure accessibility for use
 ### Help and Support
 Users should have access to comprehensive help documentation and support options, including live chat and email support, to assist with any issues or questions.
 
-## Reliability
+## 3.2.4 Reliability
 
 ### System Uptime
 The system should achieve 99.9% uptime, ensuring high availability and minimal disruption for users.
@@ -479,7 +479,7 @@ Regular backups of critical data should be performed, and a robust recovery plan
 ### Error Handling
 The system should log errors and provide meaningful, user-friendly error messages, while ensuring that sensitive information is not exposed to users.
 
-## Compatibility
+## 3.2.5 Compatibility
 
 ### Browser Support
 The system should be compatible with the latest versions of major web browsers, including Chrome, Firefox, Safari, and Edge, to ensure broad accessibility.
@@ -487,7 +487,7 @@ The system should be compatible with the latest versions of major web browsers, 
 ### Mobile Compatibility
 The system should be responsive and fully functional on mobile devices, including smartphones and tablets, to accommodate users accessing the system on various devices.
 
-## Maintainability
+## 3.2.6 Maintainability
 
 ### Code Quality
 The system should adhere to established coding standards and best practices to ensure code readability, maintainability, and ease of future development.
@@ -498,7 +498,7 @@ Comprehensive documentation should be provided for both end-users and developers
 ### Modularity
 The system should be designed in a modular fashion, allowing for easy updates and integration of new features without disrupting existing functionalities.
 
-## Performance Monitoring
+## 3.2.7 Performance Monitoring
 
 ### Monitoring Tools
 The system should integrate with performance monitoring tools to track key metrics and system health, enabling proactive management.
@@ -506,7 +506,7 @@ The system should integrate with performance monitoring tools to track key metri
 ### Alerts
 Automated alerts should be configured to notify administrators of critical issues, such as server downtime or performance bottlenecks, to enable prompt resolution.
 
-## Data Integrity
+## 3.2.8 Data Integrity
 
 ### Consistency
 The system should ensure data consistency across all components, including inventory, user profiles, and transaction records, to maintain accuracy and reliability.
