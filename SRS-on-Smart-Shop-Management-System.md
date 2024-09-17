@@ -5,15 +5,48 @@
 # Smart Shop Management System
 
 **Prepared by:**
-- Mamunur Roshid (371)
-- Md. Shakhawat Hosen (376)
-- Md. Mahfuz Molla (395)
-- Ali Jakey Shariar (397)
-- Mahammad Rokibul Hasan Shanto (400)
-- Mahfuzur Rahman (404)
+<table>
+        <tr>
+            <th>Name</th>
+            <th>Class Roll</th>
+            <th>Exam Roll</th>
+        </tr>
+        <tr>
+            <td>Mamunur Roshid</td>
+            <td>371</td>
+            <td>202183</td>
+        </tr>
+        <tr>
+            <td>Md. Shakhawat Hosen</td>
+            <td>376</td>
+            <td>202188</td>
+        </tr>
+        <tr>
+            <td>Md. Mahfuz Molla</td>
+            <td>395</td>
+            <td>202207</td>
+        </tr>
+        <tr>
+            <td>Ali Jakey Shariar</td>
+            <td>397</td>
+            <td>202209</td>
+        </tr>
+        <tr>
+            <td>Mahammad Rokibul Hasan Shanto</td>
+            <td>400</td>
+            <td>202212</td>
+        </tr>
+        <tr>
+            <td>Mahfuzur Rahman</td>
+            <td>404</td>
+            <td>202216</td>
+        </tr>
+    </table>
 
 **Department of Computer Science and Engineering**
+
 **Jahangirnagar University**
+
 **Savar, Dhaka-1342, Bangladesh**
 
 **Submission Date:** 16 September, 2024
