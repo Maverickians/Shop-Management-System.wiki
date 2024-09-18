@@ -157,4 +157,4 @@ The following table contains a rating and analysis of the common architecture ch
 
 **Analysis:** Ease of development gets a relatively high score, mostly because this pattern is so well known and is not overly complex to implement. Because most companies develop applications by separating skill sets by layers (presentation, business, database), this pattern becomes a natural choice for most business-application development. The connection between a company’s communication and organization structure and the way it develops software is outlined in what is called Conway’s law. You can Google “Conway’s law" to get more information about this fascinating correlation.
 
-
+[**PDF is Here**](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/Layered%20Architecture.pdf)
