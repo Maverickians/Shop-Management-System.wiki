@@ -11,7 +11,10 @@ The most common architecture pattern is the layered architecture pattern, otherw
 Components within the layered architecture pattern are organized into horizontal layers, each layer performing a specific role within the application (e.g., presentation logic or business logic). Although the layered architecture pattern does not specify the number and types of layers that must exist in the pattern, most layered architectures consist of four standard layers: presentation, business, persistence, and database (Figure 1-1). In some cases, the business layer and persistence layer are combined into a single business layer, particularly when the persistence logic (e.g., SQL or HSQL) is embedded within the business layer components. Thus, smaller applications may have only three layers, whereas larger and more complex business applications may contain five or more layers.
 
 Each layer of the layered architecture pattern has a specific role and responsibility within the application. For example, a presentation layer would be responsible for handling all user interface and browser communication logic, whereas a business layer would be responsible for executing specific business rules associated with the request. Each layer in the architecture forms an abstraction around the work that needs to be done to satisfy a particular business request. For example, the presentation layer doesn’t need to know or worry about how to get customer data; it only needs to display that information on a screen in particular format. Similarly, the business layer doesn’t need to be concerned about how to format customer data for display on a screen or even where the customer data is coming from; it only needs to get the data from the persistence layer, perform business logic against the data (e.g., calculate values or aggregate data), and pass that information up to the presentation layer.
+
 ![image 1](https://github.com/Maverickians/Shop-Management-System/blob/main/images/layered%201.png)
+Figure 1-1. Layered architecture pattern
+
 One of the powerful features of the layered architecture pattern is the separation of
 concerns among components. Components within a specific layer deal only with logic
 that pertains to that layer. For example, components in the presentation layer deal only
@@ -24,6 +27,9 @@ well-defined component interfaces and limited component scope.
 ## Key Concepts
 
 Notice in Figure 1-2 that each of the layers in the architecture is marked as being closed. This is a very important concept in the layered architecture pattern. A closed layer means that as a request moves from layer to layer, it must go through the layer right below it to get to the next layer below that one. For example, a request originating from the presentation layer must first go through the business layer and then to the persistence layer before finally hitting the database layer.
+
+![image 2](https://github.com/Maverickians/Shop-Management-System/blob/main/images/layered%202.png)
+Figure 1-2. Closed layers and request access
 
 So why not allow the presentation layer direct access to either the persistence layer or
 database layer? After all, direct database access from the presentation layer is much
@@ -68,8 +74,9 @@ requests are allowed to bypass this open layer and go directly to the layer belo
 the following example, since the services layer is open, the business layer is now
 allowed to bypass it and go directly to the persistence layer, which makes perfect sense.
 
-
+![image 3](https://github.com/Maverickians/Shop-Management-System/blob/main/images/layered%203.png)
 Figure 1-3. Open layers and request flow
+
 Leveraging the concept of open and closed layers helps define the relationship between
 architecture layers and request flows and also provides designers and developers with
 the necessary information to understand the various layer access restrictions within the
@@ -86,8 +93,9 @@ The customer screen is responsible for accepting the request and displaying the 
 
 The customer object in the business layer is responsible for aggregating all of the information needed by the business request (in this case to get customer information). This module calls out to the customer DAO (data access object) module in the persistence layer to get customer data, and also the order DAO module to get order information. These modules in turn execute SQL statements to retrieve the corresponding data and pass it back up to the customer object in the business layer. Once the customer object receives the data, it aggregates the data and passes that information back up to the customer delegate, which then passes that data to the customer screen to be presented to the user.
 
-
+![image 4](https://github.com/Maverickians/Shop-Management-System/blob/main/images/layered%204.png)
 Figure 1-4. Layered architecture example
+
 From a technology perspective, there are literally dozens of ways these modules can be
 implemented. For example, in the Java platform, the customer screen can be a (JSF)
 Java Server Faces screen coupled with the customer delegate as the managed bean
