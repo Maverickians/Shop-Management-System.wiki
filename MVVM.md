@@ -1,4 +1,4 @@
-# 1. Introduction to MVVM
+# 1.MVVM Design Architecture
 The Model-View-ViewModel (MVVM) is a software architectural pattern designed to facilitate the separation of the user interface (UI) development from the business logic or back-end logic of an application. Initially introduced by Microsoft for the development of applications in WPF (Windows Presentation Foundation) and Silverlight, it has since gained popularity across various platforms, including Android, iOS, and Xamarin.
 
 ![Figure 1.1: MVVM Architecture](https://github.com/Maverickians/Shop-Management-System/blob/main/images/mv4.jpg)
@@ -90,5 +90,7 @@ In Android, MVVM has become a popular architecture pattern, especially with the 
 
 ![Figure 8.1: MVVM Workflow Diagram](https://github.com/Maverickians/Shop-Management-System/blob/main/images/mv2.png)
 
-
+# 9. Summary
 The Model-View-ViewModel (MVVM) architecture is an effective design pattern that enhances application development by clearly separating concerns among data management, user interface, and application logic. The Model handles data and business rules, the View manages the presentation and user interactions, and the ViewModel bridges the gap, ensuring a cohesive flow of data and logic. This separation promotes modularity, testability, and maintainability, making MVVM a valuable approach for developing scalable and robust applications. By adhering to MVVM principles, developers can achieve cleaner code and improved application performance.
+
+
