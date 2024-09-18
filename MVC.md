@@ -35,4 +35,6 @@ In an Android app using MVC, you might have:
 - The **Controller** as activity/fragment classes that handle user interactions (like buttons or forms) and update the UI based on data from the Model.
 
 ## Example:  
-![an image](https://github.com/Maverickians/Shop-Management-System/blob/main/images/mvc.jpg)
+![an image](https://github.com/Maverickians/Shop-Management-System/blob/main/images/mvc.jpg)  
+##  
+[view pdf](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/The%20MVC%20architecture.pdf)
