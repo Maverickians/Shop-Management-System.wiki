@@ -7,7 +7,7 @@ The Model-View-ViewModel (MVVM) is a software architectural pattern designed to 
 The primary goal of MVVM is to provide a clean separation of concerns by decoupling the view (UI) from the business logic. It promotes a modular structure, making the codebase easier to maintain, test, and scale. By leveraging data binding, it facilitates real-time updates between the UI and underlying logic without manual intervention.
 
 # 3. Components of MVVM
-![Figure 3.1: MVVM Design Architecture Diagram](https://github.com/Maverickians/Shop-Management-System/blob/main/images/mv2.png)
+![Figure 3.1: MVVM Design Architecture Diagram](https://github.com/Maverickians/Shop-Management-System/blob/main/images/mv1.png)
 
 ## 3.1 Model
 The Model represents the application’s data, logic, and rules. It encapsulates the core business logic, including data retrieval, validation, and manipulation. The Model is independent of the View and ViewModel and is responsible for communicating with databases, APIs, or other data sources.
@@ -76,7 +76,7 @@ For smaller applications, the overhead introduced by the MVVM pattern may not al
 # 7. MVVM in Android Development
 In Android, MVVM has become a popular architecture pattern, especially with the introduction of tools like LiveData, ViewModel, and DataBinding libraries provided by Google. Android’s implementation of MVVM follows similar principles:
 
-![Figure 7.1: MVVM in Android](https://github.com/Maverickians/Shop-Management-System/blob/main/images/mv1.png)
+![Figure 7.1: MVVM in Android](https://github.com/Maverickians/Shop-Management-System/blob/main/images/mv3.png)
 
 - **Model**: Handles the data layer (e.g., using Room for local databases).
 - **View**: Typically implemented using Activities or Fragments.
@@ -88,7 +88,7 @@ In Android, MVVM has become a popular architecture pattern, especially with the 
 - **ViewModel**: The ViewModel requests the data from the repository and processes it (if necessary). It exposes the data using LiveData.
 - **View**: The Activity or Fragment observes changes in the LiveData object and automatically updates the UI when the data changes.
 
-![Figure 8.1: MVVM Workflow Diagram](https://github.com/Maverickians/Shop-Management-System/blob/main/images/mv3.png)
+![Figure 8.1: MVVM Workflow Diagram](https://github.com/Maverickians/Shop-Management-System/blob/main/images/mv2.png)
 
 
 The Model-View-ViewModel (MVVM) architecture is an effective design pattern that enhances application development by clearly separating concerns among data management, user interface, and application logic. The Model handles data and business rules, the View manages the presentation and user interactions, and the ViewModel bridges the gap, ensuring a cohesive flow of data and logic. This separation promotes modularity, testability, and maintainability, making MVVM a valuable approach for developing scalable and robust applications. By adhering to MVVM principles, developers can achieve cleaner code and improved application performance.
