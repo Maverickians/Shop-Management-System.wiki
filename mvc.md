@@ -34,4 +34,5 @@ In an Android app using MVC, you might have:
 - The **View** as XML layouts or Java/Jetpack Compose code that define the UI (like the screen for displaying a user's profile).
 - The **Controller** as activity/fragment classes that handle user interactions (like buttons or forms) and update the UI based on data from the Model.
 
-This architecture helps keep your code modular and easier to maintain.
+## Example:  
+![an image](https://github.com/Maverickians/Shop-Management-System/blob/main/images/mvc.jpg)
