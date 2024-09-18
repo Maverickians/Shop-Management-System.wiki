@@ -93,4 +93,5 @@ In Android, MVVM has become a popular architecture pattern, especially with the 
 # 9. Summary
 The Model-View-ViewModel (MVVM) architecture is an effective design pattern that enhances application development by clearly separating concerns among data management, user interface, and application logic. The Model handles data and business rules, the View manages the presentation and user interactions, and the ViewModel bridges the gap, ensuring a cohesive flow of data and logic. This separation promotes modularity, testability, and maintainability, making MVVM a valuable approach for developing scalable and robust applications. By adhering to MVVM principles, developers can achieve cleaner code and improved application performance.
 
-
+##  
+[Know About MVVM_ PDF Link](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/MVVM_Design_Architecture)
