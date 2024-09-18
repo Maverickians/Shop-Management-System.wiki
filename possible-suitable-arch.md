@@ -42,4 +42,5 @@ This approach breaks the application into logical layers, making it scalable and
 - **Jetpack Compose** or **XML Layouts**: For UI development in Android.
 
 This architecture will support smooth role-based operations (Manager, Salesman, Data Entry Officer), track customer profiles, manage sales, and handle notifications effectively.  
+[view pdf](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/arch_possible_solution.pdf)
 
