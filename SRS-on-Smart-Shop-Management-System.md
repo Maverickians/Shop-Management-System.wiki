@@ -26,11 +26,7 @@
             <td>395</td>
             <td>202207</td>
         </tr>
-        <tr>
-            <td>Ali Jakey Shariar</td>
-            <td>397</td>
-            <td>202209</td>
-        </tr>
+      
         <tr>
             <td>Mahammad Rokibul Hasan Shanto</td>
             <td>400</td>
