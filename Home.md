@@ -6,7 +6,7 @@
   - [Md. Mahfuz Molla](https://github.com/AptalKus)
   - [Ali Jakey Shariar](https://github.com/jakey397)
   - [Mahammad Rokibul Hasan Shanto](https://github.com/shanto832)
-  - [Md Mahfuzur Rahman](https://github.com/AnonymousSerpant)
+  - [Md. Mahfuzur Rahman](https://github.com/AnonymousSerpant)
 - **Title of the Project**: [A Smart Shop Management System.](https://github.com/Maverickians/Shop-Management-System)
 ## 2. Overview of the Project
 ### Story Description
