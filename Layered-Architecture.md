@@ -62,4 +62,4 @@ Some real-life applications of this architecture are in web applications and the
 In this article, we’ve defined layered architectures. We’ve also discussed their characteristics and the basic components that exist. We’ve looked at the benefits and drawbacks and have also detailed scenarios where it is appropriate to use them.
 
 
-[**PDF is Here**](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/Layered%20Architecture.pdf)
+[**PDF is Here**](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/SW%20Architecture-Layered%20Architecture.pdf)
