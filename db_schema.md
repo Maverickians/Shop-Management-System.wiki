@@ -1,1 +1,1 @@
-![click to show db_s](URL_to_your_image)
+![click to show db_s](https://github.com/Maverickians/Shop-Management-System/blob/main/images/db_schema.png)
