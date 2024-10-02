@@ -213,5 +213,5 @@ The official Java style guide and most major frameworks (like Android) endorse P
 ---
 
 ## [Download the Coding Standard PDF](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/Coding%20Standard%20(main).pdf)
-```
+
 
