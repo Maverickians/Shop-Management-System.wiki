@@ -1,12 +1,39 @@
+
 # Coding Standard
 
 ## Naming Convention:
 
+-  **Classes** : Use PascalCase (capitalize the first letter of each word). Example: `MainActivity`, `UserProfile`.
+-  **Methods** : Use camelCase (capitalize the first letter of each word except the first one). Example: `getUserData()`, `loadSettings()`.
+-  **Variables** : Use meaningful names in camelCase. Example: `userName`, `orderId`.
+-  **Constants** : Use UPPER_CASE with underscores separating words. Example: `MAX_USERS`, `DEFAULT_TIMEOUT`.
 
-- **Classes**: Use PascalCase (capitalize the first letter of each word). Example: `MainActivity`, `UserProfile`.
-- **Methods**: Use camelCase (capitalize the first letter of each word except the first one). Example: `getUserData()`, `loadSettings()`.
-- **Variables**: Use meaningful names in camelCase. Example: `userName`, `orderId`.
-- **Constants**: Use UPPER_CASE with underscores separating words. Example: `MAX_USERS`, `DEFAULT_TIMEOUT`.
+### Examples:
+#### Classes
+```java
+public class UserProfile {
+    // Class implementation
+}
+```
+
+#### Methods
+```java
+public void loadSettings() {
+    // Method implementation
+}
+```
+
+#### Variables
+```java
+String userName;
+int orderId;
+```
+
+#### Constants
+```java
+public static final int MAX_USERS = 100;
+public static final int DEFAULT_TIMEOUT = 30;
+```
 
 ---
 
@@ -16,11 +43,37 @@
 - Add one blank line between method declarations for readability.
 - Keep line length to a maximum of 80–100 characters for readability.
 
+### Examples:
+```java
+public class Example {
+    private int exampleField;
+
+    public Example() {
+        this.exampleField = 0;
+    }
+
+    public void exampleMethod() {
+        if (exampleField > 0) {
+            // Do something
+        }
+    }
+}
+```
+
 ### Braces:
 - Place the opening brace on the same line as the declaration (K&R style).
 - Always use braces for `if`, `else`, `for`, `while`, and `do` statements, even if the block is a single line.
 
-
+### Examples:
+```java
+public void checkValue(int value) {
+    if (value > 0) {
+        System.out.println("Positive value");
+    } else {
+        System.out.println("Non-positive value");
+    }
+}
+```
 
 ---
 
@@ -29,7 +82,38 @@
 - **Block comments**: Use `/* */` for longer descriptions.
 - **JavaDoc comments**: Use `/** */` to document classes, methods, and functions.
 
+### Examples:
+#### Single-line comments
+```java
+// This method retrieves user data
+public void getUserData() {
+    // Implementation
+}
+```
 
+#### Block comments
+```java
+/*
+ * This class handles user profiles.
+ * It includes methods for loading and saving user data.
+ */
+public class UserProfile {
+    // Class implementation
+}
+```
+
+#### JavaDoc comments
+```java
+/**
+ * Retrieves the user data from the database.
+ *
+ * @param userId The ID of the user.
+ * @return The user data.
+ */
+public UserData getUserData(int userId) {
+    // Implementation
+}
+```
 
 ---
 
@@ -45,6 +129,60 @@
 8. Private Methods
 9. Getters and Setters
 10. Inner Classes/Interfaces
+
+### Examples:
+```java
+public class Example {
+    // Constants
+    public static final int MAX_USERS = 100;
+
+    // Static Fields
+    private static int instanceCount = 0;
+
+    // Instance Variables
+    private String userName;
+
+    // Constructors
+    public Example(String userName) {
+        this.userName = userName;
+        instanceCount++;
+    }
+
+    // Static Methods
+    public static int getInstanceCount() {
+        return instanceCount;
+    }
+
+    // Public Methods
+    public String getUserName() {
+        return userName;
+    }
+
+    // Protected Methods
+    protected void setUserName(String userName) {
+        this.userName = userName;
+    }
+
+    // Private Methods
+    private void logUserName() {
+        System.out.println("User name: " + userName);
+    }
+
+    // Getters and Setters
+    public String getUserName() {
+        return userName;
+    }
+
+    public void setUserName(String userName) {
+        this.userName = userName;
+    }
+
+    // Inner Classes/Interfaces
+    public class UserProfile {
+        // Inner class implementation
+    }
+}
+```
 
 ---
 
@@ -75,3 +213,5 @@ The official Java style guide and most major frameworks (like Android) endorse P
 ---
 
 ## [Download the Coding Standard PDF](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/Coding%20Standard%20(main).pdf)
+```
+
