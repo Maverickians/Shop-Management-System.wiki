@@ -1,9 +1,9 @@
-## ** Introduction to Sphinx**
+##  Introduction to Sphinx
 Sphinx is a widely used documentation generation tool, originally designed for Python projects. It converts reStructuredText (reST) or Markdown files into various formats like HTML, PDF, LaTeX, and ePub. Sphinx is especially known for generating sophisticated, professional documentation with features such as cross-referencing, version control integration, and extensibility through various plugins.
 
 Although its primary focus is on Python projects, it can be adapted to work with Java by leveraging additional tools and configurations.
 
-## ** Usage of Sphinx for Java Projects**
+## Usage of Sphinx for Java Projects
 
 ### Installation
 Install Sphinx using Python’s package manager:
@@ -27,7 +27,7 @@ Use the `make` commands to generate different formats:
 
 ---
 
-## ** Advantages of Using Sphinx**
+## Advantages of Using Sphinx
 
 ###  Multi-format Output
 Sphinx supports generating documentation in multiple formats (HTML, PDF, LaTeX, ePub), making it suitable for a wide range of use cases.
@@ -49,7 +49,7 @@ Sphinx integrates well with version control systems like Git, allowing teams to 
 
 ---
 
-## ** Disadvantages of Using Sphinx**
+## Disadvantages of Using Sphinx
 
 ### Java Integration Complexity
 Sphinx is not natively designed for Java, which means extra setup is required to link it with Javadoc. This additional setup might increase initial project complexity, especially for teams unfamiliar with Sphinx.
