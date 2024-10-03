@@ -14,6 +14,6 @@
 **End Time:** 23:00
 
 ## Decisions
-- **Layered** architecture is decided to be followed in our project.
+- **MVVM** architecture is decided to be followed in our project.
 
 ## [pdf is here](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/CSE_404_Meeting_Minutes_03.pdf)
