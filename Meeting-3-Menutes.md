@@ -16,4 +16,4 @@
 ## Decisions
 - **MVVM** architecture is decided to be followed in our project.
 
-## [pdf is here](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/CSE_404_Meeting_Minutes_03.pdf)
+## [pdf is here](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/CSE_404_Meeting_Minutes_03.docx.pdf)
