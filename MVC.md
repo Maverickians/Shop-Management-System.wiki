@@ -37,4 +37,4 @@ In an Android app using MVC, you might have:
 ## Example:  
 ![an image](https://github.com/Maverickians/Shop-Management-System/blob/main/images/mvc.jpg)  
 ##  
-[view pdf](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/The%20MVC%20architecture.pdf)
+[View PDF of MVC](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/The%20MVC%20architecture.pdf)
