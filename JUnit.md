@@ -18,11 +18,11 @@ Incorporating JUnit into a continuous integration workflow allows teams to run t
    - Give a test class name or leave it as it is.
 4. Use `assertEquals(expected value, value from the method)` to compare results.
 5. Right-click in the created test class and select **Run Test**.  
-![adding the JUnit test class](URL or path to image 1)
+![adding the JUnit test class](https://github.com/Maverickians/Shop-Management-System/blob/main/images/JUnit_adding_test.PNG)
 
-![default location of the test class](URL or path to image 2)
+![default location of the test class](https://github.com/Maverickians/Shop-Management-System/blob/main/images/JUnit_default_location.PNG)
 
-![image 3](URL or path to image 3)
+![image 3](https://github.com/Maverickians/Shop-Management-System/blob/main/images/JUnit_3.PNG)
 
-![test passed image](URL or path to image 4)
+![test passed image](https://github.com/Maverickians/Shop-Management-System/blob/main/images/JUnit_test_passed.PNG)
 
