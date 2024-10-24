@@ -1,4 +1,4 @@
-# *Meeting 1 Agenda*
+# *Meeting 4 Agenda*
 
 **Date/Location:** 15-sept.-2024 at 11:22 in Discord
 
