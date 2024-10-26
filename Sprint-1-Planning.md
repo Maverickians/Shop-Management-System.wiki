@@ -2,6 +2,7 @@
 
 ## Decisions for Sprint-1 Planning:
 - **Sprint Backlog**: Created a List in Trello Board naming Products Backlog for tracking tasks.
+- **Link**: [Sprint Backlog](https://trello.com/b/K33vB1Vv/swe)
  
 - **SCRUM Meeting Time**: Scheduled at **9 PM** every day.
 
@@ -15,7 +16,7 @@
     - Allow customers to access and update their profile information.
      - Enable management of user-specific data, such as contact info, preferences, and purchase history.
      - Ensure data privacy and protection in compliance with standards.
-     - Conduct unit testing, follow coding standards, and add documentation.
+     - Conduct unit testing, follow coding standards, maintain selected architecture and add documentation.
 - **Assigned to**: Mamunur Roshid (MR)
 - **Deadline**: November 01, 2024
 
@@ -24,7 +25,7 @@
      - Monitor inventory levels and stock updates.
      - Track sales and customer activity within the store.
      - Implement tools for real-time insights into store performance.
-   - Conduct unit testing, follow coding standards, and add documentation.
+   - Conduct unit testing, follow coding standards,maintain selected architecture and add documentation.
 - **Assigned to**: Md. Mahfuzur Rahman (MMR)
 - **Deadline**: November 01, 2024
 ### 3. **Returning Defective Goods to Vendor**
@@ -32,7 +33,7 @@
      - Facilitate returns process for defective goods.
      - Maintain logs for returned items, including reason and vendor details.
      - Ensure efficient handling of returns in line with vendor policies.
-     - Conduct unit testing, follow coding standards, and add documentation.
+     - Conduct unit testing, follow coding standards,maintain selected architecture and add documentation.
 - **Assigned to**: Md. Mahfuz Molla (MMM)
 - **Deadline**: November 01, 2024
 
@@ -41,7 +42,7 @@
      - Send transaction notifications to customers for purchase confirmation.
      - Implement text receipt functionality for purchases.
      - Maintain a transaction log for record-keeping and customer service.
-     - Conduct unit testing, follow coding standards, and add documentation.
+     - Conduct unit testing, follow coding standards,maintain selected architecture and add documentation.
 - **Assigned to**: Mohammad Rokibul Hasan Shanto (RHS)
 - **Deadline**: November 01, 2024
 
@@ -50,7 +51,7 @@
      - Enable customers to purchase digital and physical gift cards.
      - Allow redemption of gift cards at checkout.
      - Track gift card balance and manage expiration dates.
-  - Conduct unit testing, follow coding standards, and add documentation.
+  - Conduct unit testing, follow coding standards,maintain selected architecture and add documentation.
 - **Assigned to**: Md. Shakhawat Hosen (MSH)
 - **Deadline**: November 01, 2024
 
@@ -61,7 +62,7 @@
      - Provide customers with a platform to leave reviews and feedback.
      - Implement feedback collection tools to gather insights on customer satisfaction.
      - Analyze reviews to improve store offerings and service quality.
-  - Conduct unit testing, follow coding standards, and add documentation.
+  - Conduct unit testing, follow coding standards,maintain selected architecture and add documentation.
 - **Assigned to**: Ali Jakey Shariar (AJS)
 - **Deadline**: November 01, 2024
 
