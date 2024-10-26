@@ -82,4 +82,4 @@
 
 ---
 
-# Maverickians - **Saoda HUT: A Smart Shop Management System for Your Excellence **
+# Maverickians - Saoda HUT: A Smart Shop Management System for Your Excellence 
