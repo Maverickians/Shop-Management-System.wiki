@@ -50,4 +50,15 @@
 - Will begin implementation tomorrow.
 - Setting up unit testing.
 
+**MR**  
+- Created a repository in gitHub for the team. 
+- Taught the team members how to handle the gitHub branch.
+- Will start implement the functionality.
+
+**MMR**
+- 
+- 
+- 
+
+
 ---
