@@ -3,6 +3,11 @@
 ## Decisions for Sprint-1 Planning:
 - **Sprint Backlog**: A list has been created in a Trello board named **Products Backlog** for tracking tasks.
   - **Link**: [Sprint Backlog](https://trello.com/b/K33vB1Vv/swe)
+- **SCRUM Meeting Time**: Scheduled at **9 PM** every day.
+- **Git Commit Message Format**: `<Action> by <name>`
+- **Branch Naming Convention**: Each member will create a branch named `memberName`.
+
+---
 
 - **Time Tracking Project**: 
   - To enhance our project management and effectively track our time, we have created a project in Toggl. This will allow us to monitor our work hours, analyze productivity, and optimize our workflow.
