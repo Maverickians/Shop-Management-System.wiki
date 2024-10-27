@@ -1,5 +1,8 @@
 # SPRINT 1 PLANNING FLOW
 
+## Editor
+**Md. Mahfuz Molla**
+
 ## Decisions for Sprint-1 Planning:
 - **Sprint Backlog**: A list has been created in a Trello board named **Products Backlog** for tracking tasks.
   - **Link**: [Sprint Backlog](https://trello.com/b/K33vB1Vv/swe)
