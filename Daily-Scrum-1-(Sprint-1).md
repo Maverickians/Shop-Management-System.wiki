@@ -1,6 +1,6 @@
 ## Date and Time
 
-**27 October, 9:00 - 9:15 PM**
+**27 October, 9:00 - 9:30 PM**
 
 ## Platform
 **Discord**
@@ -9,7 +9,7 @@
 **Ali Jakey Shariar**
 
 ## Meeting Length
-**15 minutes**
+**30 minutes**
 
 ---
 
