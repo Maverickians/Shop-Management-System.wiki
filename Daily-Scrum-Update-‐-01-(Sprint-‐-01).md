@@ -31,7 +31,7 @@
 - Installed the Android app but encountered SDK download issues.
 - Started exploring functions for implementation.
 
-**MRHS:**  
+**RHS:**  
 - Set up AVD for Android Studio and created a draft layout.
 - Encountered issues with UI testing and couldn’t import `ViewModel` architecture for managing LiveData.
 - Plans to write Java code to retrieve data using the calling intent.
@@ -39,7 +39,8 @@
 **MMM:**  
 - Configured AVD in Android Studio, created an activity for assigned functionality, and set up a toggle for project time management.
 - Wrote a Java class, performed unit testing with four cases, and updated Sprint 1 planning in the wiki.
-- Encountered unit testing issues related to `ViewModel` architecture and plans to write Java code for data retrieval using intent, followed by creating a Git branch to push individual tasks.
+- Encountered unit testing issues related to `ViewModel` architecture 
+- Plans to write Java code for data retrieval using intent, followed by creating a Git branch to push individual tasks.
 
 **AJS:**  
 - Currently exploring the functionality to implement.
