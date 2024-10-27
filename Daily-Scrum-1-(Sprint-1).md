@@ -37,12 +37,10 @@
 - Plans to write Java code to retrieve data using the calling intent.
 
 **MMM:**  
-- Configured AVD in Android Studio and created an activity for the assigned functionality.
-- Wrote a Java class and performed unit testing with four cases.
-- Updated Sprint 1 planning in the wiki.
-- Set up a toggle for project time management.
-- Encountered issues with unit testing, unsure if the ViewModel architecture is being followed correctly.
-- Plans to write Java code to retrieve data using the calling intent and create a Git branch for task push.
+**MMM:**  
+- Configured AVD in Android Studio, created an activity for assigned functionality, and set up a toggle for project time management.
+- Wrote a Java class, performed unit testing with four cases, and updated Sprint 1 planning in the wiki.
+- Encountered unit testing issues related to `ViewModel` architecture and plans to write Java code for data retrieval using intent, followed by creating a Git branch to push individual tasks.
 
 **AJS:**  
 - Currently exploring the functionality to implement.
