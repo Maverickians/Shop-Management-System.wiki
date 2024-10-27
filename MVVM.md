@@ -1,3 +1,6 @@
+## Editor
+**MD. MAHFUZ MOLLA**
+
 # MVVM Design Architecture
 The Model-View-ViewModel (MVVM) is a software architectural pattern designed to facilitate the separation of the user interface (UI) development from the business logic or back-end logic of an application. Initially introduced by Microsoft for the development of applications in WPF (Windows Presentation Foundation) and Silverlight, it has since gained popularity across various platforms, including Android, iOS, and Xamarin.
 
