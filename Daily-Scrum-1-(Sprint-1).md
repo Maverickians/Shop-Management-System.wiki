@@ -1,32 +1,55 @@
-## Date and Time
+# Meeting Notes - 27 October
 
-**27 October, 9:00 - 9:15 PM**
+**Date and Time:**  
+27 October, 9:00 - 9:15 PM  
 
-## Platform
-**Discord**
+**Platform:**  
+Discord  
 
-## Editor
-**Ali Jakey Shariar**
+**Editor:**  
+Ali Jakey Shariar  
 
-## Meeting Length
-** 15 minutes**
+**Meeting Length:**  
+15 minutes  
 
 ---
 
 ## Today's Agenda
-* Briefing Project Idea
-* GitHub Problem 
-* Work Progress Informing
-* What to do for Tomorrow
-* Meeting Time for Tomorrow
+- Briefing Project Idea
+- GitHub Problem
+- Work Progress Update
+- Plan for Tomorrow
+- Tomorrow’s Meeting Time
+
+---
 
 ## Task Progress and Decisions
 
-1. Individual's Update
-MSH: Set the toggle up and explored the app. Set the android app up but facing problem during SDK download. Started exploring the function that will be implemented. Tomorrow the layout drawing will be done and  
-MRHS: Set up adv for android studio and drew draft layout. The problem is with UI testing , cannot import viewModel architecture for holding live data.  
-Want to write java code to retrieve data from the activity that's calling intent.
-MMM: Set up AVD for android studio, create An activity for my assigned task functionality. Wrote a java class and perform unit test with 4 test cases. Updated Sprint 1 planning in wiki. Also Set up toggle for project time management. Problem arouse with unit testing , cannot understand  viewmodel architecture followed or not for holding live data. Will write java code to retrieve data from the activity that's calling  (intent) and create git branch to push my individual task.
-AJS: Exploring the function that has to be implemented. Facing problem to maintain the architecture and writing code according to the architecture. I will start implementing from tomorrow.
+### Individual Updates
 
+**MSH:**  
+- Set up the toggle and began exploring the app.
+- Installed the Android app but encountered SDK download issues.
+- Started exploring functions for implementation.
+
+**MRHS:**  
+- Set up Android Studio AVD and created a draft layout.
+- Encountered issues with UI testing and couldn’t import `ViewModel` architecture for managing LiveData.
+- Plan to write Java code to retrieve data using the calling intent.
+
+**MMM:**  
+- Configured AVD in Android Studio and created an activity for the assigned functionality.
+- Wrote a Java class and ran unit tests with four cases.
+- Updated Sprint 1 planning in the wiki.
+- Set up a toggle for project time management.
+- Encountered issues with unit testing, unsure if the ViewModel architecture is being followed correctly.
+- Plan to write Java code to retrieve data using the calling intent and create a Git branch for task push.
+
+**AJS:**  
+- Currently exploring the functionality to implement.
+- Facing challenges with maintaining the architecture and writing code accordingly.
+- Will begin implementation tomorrow.
+- Setting up unit testing.
+
+---
 
