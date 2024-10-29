@@ -1,6 +1,6 @@
 ## Date and Time
 
-**28 October, 9:00 - 9:20 PM**
+**29 October, 9:00 - 9:20 PM**
 
 ## Platform
 **Discord**
@@ -29,10 +29,9 @@
 - Plans to write Java code to retrieve data using the calling intent.
   
 **MMM:**  
-- Configured AVD in Android Studio, created an activity for assigned functionality, and set up a toggle for project time management.
-- Wrote a Java class, performed unit testing with four cases, and updated Sprint 1 planning in the wiki.
-- Encountered unit testing issues related to `ViewModel` architecture 
-- Plans to write Java code for data retrieval using intent, followed by creating a Git branch to push individual tasks.
+-Created an activity in Android Studio,wrote some java classes and layout xml files(maintain Coding standards and tried to maintain selected architecture), performed unit testing of a class(with four test cases) successfully, created a git branch naming mahfuz, and updated Daily Scrum Update 2 (Sprint-01) in the wiki with a PDF document( which made by Overleaf).
+- Unit testing successful of a class but worried about coding maintained selected architecture or not.
+- Plans to connect Firebase database connection to Android Studio, followed by creating a Git branch to push individual tasks.
 
 **MSH:**  
 - Set the toggle up and began exploring the app.
