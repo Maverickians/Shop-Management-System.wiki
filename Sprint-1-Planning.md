@@ -94,4 +94,8 @@
 
 ---
 
+## [Download_Sprint_1_PDF](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/Sprint_1_Planning.pdf)
+
+---
+
 # Team Maverickians - "Saoda HUT: A Smart Shop Management System for Your Excellence"
