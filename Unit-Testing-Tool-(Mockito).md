@@ -71,3 +71,6 @@ public class UserServiceTest {
         assertEquals("John Doe", user.getName());
     }
 }
+
+
+## [Know About Mockito](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/Know_About_Mockito.pdf)
