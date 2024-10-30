@@ -29,12 +29,12 @@
 - I can't send message. Android manifesto is alright but still, can't test intent calling (issue is with mockito)
 - 
 
---
-  
+
 **MMM:**  
 - Created git branch and made connection into Android Studio project, write some classes for ViewModel and performed unit testing successfully.
 - Tried to connect Firebase realtime database with project but failed, unable to push todays task in my branch but manually pushed some files successfully. 
 - Will complete to solve git and firebase issues, and complete remaining tasks.
+
 
 **MSH:**  
 - 
