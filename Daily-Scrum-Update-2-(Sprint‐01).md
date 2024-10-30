@@ -29,7 +29,7 @@
 - write codes maintaining mvvm
   
 **MMM:**  
- - Created an activity in Android Studio,wrote some java classes and layout xml files(maintain Coding standards and tried to maintain selected architecture), performed unit testing of a class(with four test cases) successfully, created a git branch naming mahfuz, and updated Daily Scrum Update 2 (Sprint-01) in the wiki with a PDF document( which made by Overleaf).
+ - Created an activity in Android Studio, wrote some java classes and layout xml files(maintain Coding standards and tried to maintain selected architecture), performed unit testing of a class(with four test cases) successfully and updated Daily Scrum Update 2 (Sprint-01) in the wiki with a PDF document( which made by Overleaf).
 - Unit testing successful of a class but worried about coding maintained selected architecture or not.
 - Plans to connect Firebase database connection to Android Studio, followed by creating a Git branch to push individual tasks.
 
