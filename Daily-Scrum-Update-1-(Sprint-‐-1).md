@@ -27,9 +27,9 @@
 ### Individual's Update
 
 **RHS:**  
-- Set up AVD for Android Studio and created a draft layout.
-- Encountered issues with UI testing and couldn’t import `ViewModel` architecture for managing LiveData.
-- Plans to write Java code to retrieve data using the calling intent.
+- Set up AVD for Android Studio.
+- 
+- write draft layout and design
   
 **MMM:**  
 - Explored assigned task to better understand, configured AVD in Android Studio, created an activity for assigned functionality, and set up a toggle for project time management and updated Sprint 1 planning in the wiki.
