@@ -1,16 +1,14 @@
 ## Date and Time
 
-**29 October, 9:00 - 9:30 PM**
+**29 October, 9:00 - 9:20 PM**
 
 ## Platform
 **Discord**
 
-## Editor
-**Shanto**
 
 ## Meeting Length
 ** **
-
+20 mins
 ---
 
 ## Today's Agenda
@@ -28,12 +26,12 @@
 **RHS:**  
 - Learned how to pass 2d array and retrieve it in other activity
 - confusion about how intent could be tested since it involves 2 activities
-- Separate  the model from viewmodel and run test cases on unit module (model classes)
+- Complete the model from viewmodel
   
 **MMM:**  
-- 
-- 
-- 
+- Created git branch and made connection into Android Studio project, write some classes for ViewModel and performed unit testing successfully.
+- Tried to connect Firebase realtime database with project but failed, unable to push todays task in my branch but manually pushed some files successfully. 
+- Will complete to solve git and firebase issues, and complete remaining tasks.
 
 **MSH:**  
 - 
