@@ -24,9 +24,9 @@
 ### Individual's Update
 
 **RHS:**  
-- write  java code to retrieve data from the activity that's calling  (intent),
-- problem gradle problem while connecting to firebase, live data problem 
-- start unit testing
+- writing Notificationviewmodel that responds to activity that calls it 
+-  
+- start writing codes following architecture
   
 **MMM:**  
  - Created an activity in Android Studio,wrote some java classes and layout xml files(maintain Coding standards and tried to maintain selected architecture), performed unit testing of a class(with four test cases) successfully, created a git branch naming mahfuz, and updated Daily Scrum Update 2 (Sprint-01) in the wiki with a PDF document( which made by Overleaf).
