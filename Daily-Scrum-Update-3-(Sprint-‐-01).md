@@ -29,9 +29,9 @@
 - Complete the model from viewmodel
   
 **MMM:**  
-- Created git branch and made connection into Android Studio project, write some classes for ViewModel and performed unit testing successfully.
-- Tried to connect Firebase realtime database with project but failed, unable to push todays task in my branch but manually pushed some files successfully. 
-- Will complete to solve git and firebase issues, and complete remaining tasks.
+- Created git branch, wrote some classes for ViewModel, generated test class, wrote test case and performed unit testing successfully.
+- Tried to connect Firebase realtime database with project but failed.
+- Will solve firebase issues, and more unit testing with new test cases.
 
 **MSH:**  
 - 
