@@ -28,7 +28,7 @@
 **RHS:**  
 - Learned how to pass 2d array and retrieve it in other activity
 - confusion about how intent could be tested since it involves 2 activities
-- Complete the model from viewmodel
+- Separate  the model from viewmodel
   
 **MMM:**  
 - 
