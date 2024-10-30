@@ -2,6 +2,7 @@
 
 ## Introduction
 Mockito is a widely-used mocking framework for Java applications that simplifies unit testing by allowing developers to create and configure mock objects. These mocks simulate the behavior of real objects, enabling isolated testing of components without relying on their actual implementations. Mockito is particularly useful in scenarios where dependencies are complex, slow, or impractical to use during testing.
+ [Mockito](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/Know_About_Mockito.pdf)
 
 ## Features
 - **Easy Mock Creation**: Provides a simple API to create mock objects using the `mock()` method.
@@ -72,7 +73,3 @@ public class UserServiceTest {
     }
 }
 
----
-
-
- [Know About Mockito](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/Know_About_Mockito.pdf)
