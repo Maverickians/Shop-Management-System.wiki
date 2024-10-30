@@ -31,9 +31,9 @@
 
 
 **MMM:**  
-- Created git branch and made connection into Android Studio project, write some classes for ViewModel and performed unit testing successfully.
+- Made connection into Android Studio project, written some classes for ViewModel and performed unit testing successfully, update Daily Scrum 4 in wiki
 - Tried to connect Firebase realtime database with project but failed, unable to push todays task in my branch but manually pushed some files successfully. 
-- Will complete to solve git and firebase issues, and complete remaining tasks.
+- Will solve git and firebase issues, and complete remaining tasks within deadline.
 
 
 **MSH:**  
