@@ -72,5 +72,7 @@ public class UserServiceTest {
     }
 }
 
+---
+
 
  [Know About Mockito](https://github.com/Maverickians/Shop-Management-System/blob/main/Docs/Know_About_Mockito.pdf)
