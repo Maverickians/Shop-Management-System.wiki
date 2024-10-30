@@ -10,16 +10,16 @@ Extensive Plugins: Integrates with a wide variety of tools.
 Customizable: Supports both declarative and scripted pipelines for complex workflows.
 Scalable: Can distribute builds across multiple nodes for large projects.
 ### Advantages
-**Free and Open-Source**: No cost with strong community support.
-**Extensive Plugins**: Integrates with a wide variety of tools.
-**Customizable**: Supports both declarative and scripted pipelines for complex workflows.
-** Scalable**: Can distribute builds across multiple nodes for large projects.
+**Free and Open-Source**: No cost with strong community support.<br>
+**Extensive Plugins**: Integrates with a wide variety of tools.<br>
+**Customizable**: Supports both declarative and scripted pipelines for complex workflows.<br>
+** Scalable**: Can distribute builds across multiple nodes for large projects.<br>
 
 ### Disadvantages
-**Complex Setup**: Initial configuration can be complex.
-**High Resource Usage**: Can be resource-intensive.
-** Plugin Compatibility Issues**: Frequent updates may cause conflicts.
-** Outdated UI**: The interface may feel less modern compared to alternatives.
+**Complex Setup**: Initial configuration can be complex.<br>
+**High Resource Usage**: Can be resource-intensive.<br>
+** Plugin Compatibility Issues**: Frequent updates may cause conflicts.<br>
+** Outdated UI**: The interface may feel less modern compared to alternatives.<br>
 ## Why Choose Jenkins?
 
 Jenkins is preferred for its **flexibility, plugin ecosystem, and self-hosted nature**, making it ideal for customized CI/CD workflows. While alternatives like **GitLab CI/CD, CircleCI**, or **GitHub Actions** are popular, Jenkins provides unmatched flexibility and support for complex, self-hosted builds.
