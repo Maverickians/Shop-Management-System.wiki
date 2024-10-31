@@ -40,10 +40,10 @@
 **MR**  
 
 
-**MMR**
-- 
-- 
-- 
+**MMR:**
+-Learned some more of android studio 
+- Wondering on how the rendering and view works
+- Contemplate on how to implement mvvm
 
 
 ---
