@@ -40,6 +40,7 @@
 - took a overview on mvvm 
 - facing problem to apply the architecture pattern on our project, haven't clear understanding
 - want to try mvvm on our project
+
 **AJS:**  
 - Implementing is going on with full concentration.
 - Facing various problem during the work. Can't combine the files fully.
