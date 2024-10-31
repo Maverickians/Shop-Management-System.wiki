@@ -53,9 +53,9 @@
 - Will start implement the functionality.
 
 **MMR**
-- 
-- 
-- 
+- Learned how android studio works
+- Faced challenges on too many functionalities
+- Will learn about more about this topic
 
 
 ---
