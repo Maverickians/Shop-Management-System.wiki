@@ -53,9 +53,9 @@
 - 
 
 **MMR**
-- 
-- 
-- 
+- Coded the Add Provision requirement 
+- Toggl didn't track my timings. Complained it to teammates
+- Will look into unit testing
 
 
 ---
