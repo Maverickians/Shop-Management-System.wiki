@@ -38,7 +38,9 @@
 **AJS:**  
 
 **MR**  
-
+- Learn the MVVM concept. How ro use it
+- face problem to learn it
+- will make design of access info
 
 **MMR:**
 - Learned some more of android studio 
