@@ -21,16 +21,7 @@ the Javadoc tool:
 ![Creating a documentation](https://github.com/Maverickians/Shop-Management-System/blob/main/images/javadoc3.png)
 This creates the documentation in the specified docs/ folder, providing HTML pages with an
 index and detailed API documentation based on the code's Javadoc comments.
-##  Documentation Creation
-Once Javadoc comments are written in the source code, you can generate documentation using
-the Javadoc tool:
-This creates the documentation in the specified docs/ folder, providing HTML pages with an
-index and detailed API documentation based on the code's Javadoc comments.
-## Documentation Creation
-Once Javadoc comments are written in the source code, you can generate documentation using
-the Javadoc tool:
-This creates the documentation in the specified docs/ folder, providing HTML pages with an
-index and detailed API documentation based on the code's Javadoc comments.
+
 ##  Documentation Creation
 Once Javadoc comments are written in the source code, you can generate documentation using
 the Javadoc tool:
