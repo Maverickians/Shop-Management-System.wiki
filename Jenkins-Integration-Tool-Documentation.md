@@ -1,4 +1,4 @@
-# Jenkins Integration Tool Documentation
+# Jenkins Integration Tool
 ## Overview
 
 **Jenkins** is an open-source automation server that enables Continuous Integration (CI) and Continuous Delivery (CD) by automating build, test, and deployment processes in software development. Jenkins is known for its extensive plugin ecosystem and flexibility, which makes it adaptable for various workflows and environments.
