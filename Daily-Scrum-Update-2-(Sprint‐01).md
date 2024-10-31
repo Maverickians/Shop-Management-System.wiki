@@ -34,6 +34,9 @@
 - Plans to connect Firebase database connection to Android Studio, followed by creating a Git branch to push individual tasks.
 
 **MSH:**  
+- Fixed the issue with the toggle state not saving.
+- facing problem from sdk manager
+- will learn github commands
 
 **AJS:**  
 
