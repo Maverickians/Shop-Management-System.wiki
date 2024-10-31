@@ -34,9 +34,9 @@
 - Will solve firebase issues, and more unit testing with new test cases.
 
 **MSH:**  
-- 
-- 
-- 
+- learnt github basic commands and operation
+- facing problem with token access
+- will learn mvvm architechture, how it works on a project
 
 **AJS:**  
 - Implementing the function (Review and Feedback). Cloned the github repository and created the branch.
