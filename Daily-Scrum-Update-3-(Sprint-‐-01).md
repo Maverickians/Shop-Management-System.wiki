@@ -50,9 +50,9 @@
 - 
 
 **MMR**
-- 
-- 
-- 
+- Did research on the functional requirement that was assigned to me 
+- Faced challenges on what the class attributes should be so that it doesn't conflict my fellow developers. Conversed with teammates
+- Will implement the findings in code
 
 
 ---
