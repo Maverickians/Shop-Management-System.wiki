@@ -39,9 +39,9 @@
 - 
 
 **AJS:**  
-- 
-- 
-- 
+- Implementing the function (Review and Feedback). Cloned the github repository and created the branch.
+- Facing problem during applying the command of git.
+- Will be clear about all the git commands and improve the implementation.
 
 
 **MR**  
