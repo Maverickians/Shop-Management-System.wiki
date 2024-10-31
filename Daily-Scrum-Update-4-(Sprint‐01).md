@@ -42,9 +42,9 @@
 - 
 
 **AJS:**  
-- 
-- 
-- 
+- Implementing is going on with full concentration.
+- Facing various problem during the work. Can't combine the files fully.
+- Will start the unit testing.
 
 
 **MR**  
