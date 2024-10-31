@@ -45,9 +45,9 @@
 
 
 **MR**  
-- 
-- 
-- 
+- Make Customer and Purchase Class for Model
+- Face Problem for Uni Testing
+- Will design the front end
 
 **MMR**
 - Did research on the functional requirement that was assigned to me 
