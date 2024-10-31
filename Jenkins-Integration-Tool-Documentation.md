@@ -5,10 +5,6 @@
 ## Installing Jenkins
 **Windows/macOS:** Download the installer from [jenkins.io](https://www.jenkins.).
 ## Advantages and Disadvantages
-Free and Open-Source: No cost with strong community support.
-Extensive Plugins: Integrates with a wide variety of tools.
-Customizable: Supports both declarative and scripted pipelines for complex workflows.
-Scalable: Can distribute builds across multiple nodes for large projects.
 ### Advantages
  * **Free and Open-Source**: No cost with strong community support.<br>
  * **Extensive Plugins**: Integrates with a wide variety of tools.<br>
