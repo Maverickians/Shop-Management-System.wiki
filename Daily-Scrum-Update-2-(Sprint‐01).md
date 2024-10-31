@@ -38,7 +38,10 @@
 - facing problem from sdk manager
 - will learn github commands
 
-**AJS:**  
+**AJS:**
+- Making clear myself about the architecture we will use.
+- The architecture is being felt very complex.
+- Will start implement and be clear about the architecture.  
 
 **MR**  
 - Learn the MVVM concept. How ro use it
