@@ -24,9 +24,9 @@
 ### Individual's Update
 
 **RHS:**  
-- Performed run test case for few (not with mockito, only basic junit test for modules)
-- I can't send message. Android manifesto is alright but still, can't test intent calling (issue is with mockito)
 - 
+-
+-
 
 
 **MMM:**  
@@ -36,25 +36,25 @@
 
 
 **MSH:**  
-- took a overview on mvvm 
-- facing problem to apply the architecture pattern on our project, haven't clear understanding
-- want to try mvvm on our project
+-
+-
+-
 
 **AJS:**  
-- Implementing is going on with full concentration.
-- Facing various problem during the work. Can't combine the files fully.
-- Will start the unit testing.
+-
+-
+-
 
 
 **MR**  
-- Make Front End
-- Face problem to use material UI
-- Will use Junit for unit testing
+-
+-
+-
 
 **MMR**
-- Coded the Add Provision requirement 
-- Toggl didn't track my timings. Complained it to teammates
-- Will look into unit testing
+-
+-
+-
 
 
 ---
