@@ -1,4 +1,4 @@
-# **SPRINT 2 TASKS**
+# **SPRINT 2 PLANNING FLOW**
 
 ## Editor
 **Md. Mahfuz Molla**
