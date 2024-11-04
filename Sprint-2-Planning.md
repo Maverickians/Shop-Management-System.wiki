@@ -44,8 +44,8 @@
 
 ### 3. **Receiving Return/Refund from Customer**
    - **Tasks**: 
-     - Send transaction notifications to customers for purchase confirmation.
-     - Implement text receipt functionality for purchases.
+     - Match is the transaction ever happened.
+     - Check if the Customer is worthy of return or refund.
      - Maintain a transaction log for record-keeping and customer service.
      - Conduct unit testing, follow coding standards, maintain selected architecture, and add documentation.
 - **Assigned to**: Mohammad Rokibul Hasan Shanto (RHS)
