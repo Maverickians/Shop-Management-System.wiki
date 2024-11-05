@@ -42,7 +42,7 @@
 
 **AJS:**  
 - Currently exploring the functionality to implement.
-- Facing challenges with maintaining the architecture and writing code accordingly.
+- Facing problem during the starting time of the project. Deciding If I will open another branch or do the work in the previous branch.
 - Will begin implementation tomorrow.
 
 
