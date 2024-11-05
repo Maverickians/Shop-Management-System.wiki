@@ -19,13 +19,14 @@
 
 ## Evaluation and Analysis
 
-| What went well                | What went wrong | How can we improve    |
-|-----------------------|-----------|-------------|
-|          |          |         |
-|            |         |           |
-|  |          |               |
-|        |        |             |
-|       |          |          |
+|Feature Name | What went well                | What went wrong | How can we improve    |
+|--------------|-----------------------|-----------|-------------|
+|        |            |          |           |
+|        |            |          |           |
+|        |            |          |           |
+|        |            |          |           |
+|        |            |          |           |
+|        |            |          |           |
 
 ## Learning Outcome- What have we learnt?
 
