@@ -1,6 +1,6 @@
 ## Date and Time
 
-**27 October, 9:00 - 9:30 PM**
+**04 November, 9:00 - 9:30 PM**
 
 ## Platform
 **Discord**
