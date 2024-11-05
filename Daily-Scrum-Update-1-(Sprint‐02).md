@@ -6,7 +6,7 @@
 **Discord**
 
 ## Editor
-**Ali Jakey Shariar**
+**MD. MAHFUZ MOLLA**
 
 ## Meeting Length
 **30 minutes**
