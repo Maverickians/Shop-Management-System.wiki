@@ -21,12 +21,12 @@
 
 |Feature Name | What went well                | What went wrong | How can we improve    |
 |--------------|-----------------------|-----------|-------------|
-|        |            |          |           |
-|        |            |          |           |
-|        |            |          |           |
-|        |            |          |           |
-|        |            |          |           |
-|        |            |          |           |
+|  Customer profile access & information management      |            |          |           |
+|  Supervision the Store/Add Provision      |            |          |           |
+|   Transaction notification & text receipt     |            |          |           |
+|    Returning Defective Products to the Vendor    |            |          |           |
+|    Purchasing and Redeeming Gift Cards    |            |          |           |
+|    Review Feedback    |            |          |           |
 
 ## Learning Outcome- What have we learnt?
 
