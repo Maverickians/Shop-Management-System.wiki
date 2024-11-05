@@ -21,7 +21,7 @@
 
 |Feature Name | What went well                | What went wrong | How can we improve    |
 |--------------|-----------------------|-----------|-------------|
-|  Customer profile access & information management      |            |          |           |
+|  Customer profile access & information management      | Customer Profile info Ui Done well.            | Firebase integration is not done         | Firestore Database can be implemented to improve the feature           |
 |  Supervision the Store/Add Provision      |            |          |           |
 |   Transaction notification & text receipt     |            |          |           |
 |    Returning Defective Products to the Vendor    |            |          |           |
