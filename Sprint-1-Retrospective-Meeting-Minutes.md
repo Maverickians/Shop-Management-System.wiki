@@ -1,5 +1,5 @@
 ## Date, Time and Location
-`16 February 2024` `10:00 PM - 10:45 PM` `Google Meet`
+`2 November 2024` `09:00 PM - 10:00 PM` `Discord`
 ## Meeting Chair and Note-taker
  `Mamunur Roshid(MR)`
 
