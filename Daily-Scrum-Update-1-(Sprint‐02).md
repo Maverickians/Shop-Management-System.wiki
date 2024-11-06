@@ -52,9 +52,9 @@
 - Will start implement the functionality.
 
 **MMR**
-- Learned how android studio works
-- Faced challenges on too many functionalities
-- Will learn about more about this topic
+- Uploaded product backlog 
+- Had to learn more about the TDD for implementation 
+- Will look into integration testing as per request 
 
 
 ---
