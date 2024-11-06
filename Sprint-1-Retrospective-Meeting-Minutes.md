@@ -34,8 +34,5 @@
 * How to do unit testing, time tracking using toggle and how a team works collaboratively.
 * In Sprint-1, I learnt how to use toggle for progress tracking of any assigned project's task for efficient time management, Unit Testing , Documentation Generation etc.Through this sprint, we maintain daily scrum meeting where we are talking about our success ,problems and what we will do next day. We discuss our problems and works unitedly that teach me a lot. I feel how a collaborative team works for a shared goal.
 * Understanding how to integrate firebase on android project
-*
-*
-
 
 
