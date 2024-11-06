@@ -52,9 +52,9 @@
 -
 
 **MMR**
--
--
--
+- Completed unit testing 
+- Uploaded code to my banch of the repository 
+- Will upload the product backlog of sprint-2
 
 
 ---
