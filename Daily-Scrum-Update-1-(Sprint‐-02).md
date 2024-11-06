@@ -47,9 +47,9 @@
 
 
 **MR**  
-- Created a repository in gitHub for the team. 
-- Taught the team members how to handle the gitHub branch.
-- Will start implement the functionality.
+- 
+-
+-
 
 **MMR**
 - Uploaded product backlog 
