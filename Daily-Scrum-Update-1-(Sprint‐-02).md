@@ -36,7 +36,7 @@
 - Plans to write Java code for data retrieval using intent, unit testing and make a clearer concept about integration testing.
 
 **MSH:**  
-- Explored assigned task, set up an activity in Android Studio and study about integration testing.
+- Explored requirement
 - Doesn't understand how I perform integration testing.
 - Will learn integration testing.
 
@@ -47,14 +47,14 @@
 
 
 **MR**  
-- 
--
--
+- Research about Payment.
+- Faced problem to choose which payment will be added
+- Will start implement code
 
 **MMR**
-- Uploaded product backlog 
-- Had to learn more about the TDD for implementation 
-- Will look into integration testing as per request 
+- Researched the requirement
+- faced problem for integration
+- Will look more into integration testing as per request 
 
 
 ---
