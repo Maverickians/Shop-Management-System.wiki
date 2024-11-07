@@ -24,9 +24,9 @@
 ### Individual's Update
 
 **RHS:**  
+- Test cases done
 - 
--
--
+- Start working on sprint 2
 
 
 **MMM:**  
