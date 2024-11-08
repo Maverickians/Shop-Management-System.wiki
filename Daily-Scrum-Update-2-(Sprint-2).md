@@ -26,9 +26,9 @@
 ### Individual's Update
 
 **RHS:**  
-- 
--
-- 
+- Completed layout and basic UI
+- TDD concept is still vague
+- Learn  how to test Database read/write operation
   
 **MMM:**  
 - 
