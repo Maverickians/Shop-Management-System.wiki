@@ -31,9 +31,9 @@
 - Learn  how to test Database read/write operation
   
 **MMM:**  
-- 
-- 
-- 
+- Created activity layout, trying to perform Unit Testing in TDD concept, created a new branch for Sprint-2
+- Can't perform unit testing.
+- Will perform unit testing for written java classes and test Database.
 
 **MSH:**  
 - 
