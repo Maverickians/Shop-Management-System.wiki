@@ -34,9 +34,9 @@
   
   
 **MMM:**  
-- 
-- 
-- 
+- Created activity in Android Studio for 'Tier Based Customer Privilege' successfully.
+- Facing trouble to unit testing.
+- Will perform Unit Testing .
 
 **MSH:**  
 - 
