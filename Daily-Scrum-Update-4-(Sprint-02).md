@@ -1,0 +1,66 @@
+## Date and Time
+
+**10 November, 9:00 - 9:30 PM**
+
+## Platform
+**Discord**
+
+## Editor
+**Mohammad Rokibul Hassan Shanto**
+
+## Meeting Length
+**30 minutes**
+
+---
+
+## Today's Agenda
+- Learn about progress of individuals 
+- Discuss possibly solutions of problems
+- 
+- 
+
+---
+
+## Task Progress and Decisions
+
+### Individual's Update
+
+**RHS:**  
+- Unit Testing with TDD method done,
+   Firebase connection don
+- Cannot test modules that is connected to 
+  firebase 
+- See if more functionality can be added 
+  for better user interactionn
+  
+  
+**MMM:**  
+- 
+- 
+- 
+
+**MSH:**  
+- 
+- 
+- 
+
+**AJS:**  
+- 
+- 
+- 
+
+
+**MR**  
+- 
+- 
+- 
+
+**MMR**
+- 
+- 
+- 
+
+
+---
+
+# Team Maverickians - "Saoda HUT: A Smart Shop Management System for Your Excellence"
