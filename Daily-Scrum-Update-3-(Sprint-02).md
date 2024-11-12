@@ -50,9 +50,9 @@
 
 
 **MR**  
-- 
-- 
-- 
+- Customer info add page viewmodel done.
+- Unit testing can't perform for viewmodel
+- will create add product page
 
 **MMR**
 - 
