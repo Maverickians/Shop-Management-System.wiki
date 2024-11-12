@@ -1,0 +1,64 @@
+## Date and Time
+
+**11 November, 9:00 - 9:30 PM**
+
+## Platform
+**Discord**
+
+## Editor
+**Mohammad Rokibul Hassan Shanto**
+
+## Meeting Length
+**30 minutes**
+
+---
+
+## Today's Agenda
+- Learn about progress of individuals 
+- Discuss Integreation process
+- 
+- 
+
+---
+
+## Task Progress and Decisions
+
+### Individual's Update
+
+**RHS:**  
+- Unit testing modules completed 
+- can't test when it's related to firebase 
+   and UI
+- Start Continuous Integreation 
+  
+  
+**MMM:**  
+- 
+- 
+- 
+
+**MSH:**  
+- 
+- 
+- 
+
+**AJS:**  
+- 
+- 
+- 
+
+
+**MR**  
+- 
+- 
+- 
+
+**MMR**
+- 
+- 
+- 
+
+
+---
+
+# Team Maverickians - "Saoda HUT: A Smart Shop Management System for Your Excellence"
