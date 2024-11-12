@@ -47,9 +47,9 @@
 
 
 **MR**  
-- 
-- 
-- 
+- Customer info add page ui done
+- Can't perform unit testin
+- will add viewmodel for this page
 
 **MMR**
 - 
