@@ -51,9 +51,9 @@
 
 
 **MR**  
-- 
-- 
-- 
+- Add Product page Ui done
+- can't use firebase to retrieve product info. need to add product info manualy
+- will page viewmodel for this page
 
 **MMR**
 - 
