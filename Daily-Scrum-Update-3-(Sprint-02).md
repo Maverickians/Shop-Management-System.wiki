@@ -55,9 +55,9 @@
 - will create add product page
 
 **MMR**
-- 
-- 
-- 
+- Successfully added a test case in TDD way
+- Facing constant challenge in integration 
+- Will look into git merge as I have some doubt
 
 
 ---
