@@ -35,7 +35,7 @@
   
   
 **MMM:**  
-- Unit Testing of a Model Class and a ViewModel class done successfully
+- Unit Testing of a Model Class done successfully
 - Can't connect firebase to app module.
 - Will connect firebase to app module and test related classes.
 
