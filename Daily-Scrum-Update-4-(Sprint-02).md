@@ -56,9 +56,9 @@
 - will page viewmodel for this page
 
 **MMR**
-- 
-- 
-- 
+- Coding part is almost finished 
+- Facing problems with teammates feature implementation 
+- Will look again into integration
 
 
 ---
