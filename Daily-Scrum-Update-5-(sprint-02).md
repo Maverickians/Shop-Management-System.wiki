@@ -33,9 +33,9 @@
   
   
 **MMM:**  
-- 
-- 
-- 
+- 'Tier Based Customer Privilege' coding part, some Unit testing done.
+- Can't test viewmodel classes.
+- Will solve facing issues and start CI testing.
 
 **MSH:**  
 - 
