@@ -52,9 +52,9 @@
 - will add viewmodel for this page
 
 **MMR**
-- 
-- 
-- 
+- Got some info about integration testing 
+- Faced problems while implementing TDD
+- Will look more into TDD
 
 
 ---
