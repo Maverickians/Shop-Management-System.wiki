@@ -49,9 +49,9 @@
 
 
 **MMR**  
-- 
-- 
-- 
+- Coding part complete
+- As our approach was TDD, no additional unit testing is needed
+- Will look into collaborative works
 
 
 
